@@ -373,7 +373,7 @@ ul {
 }
 
 .page-hero {
-    padding: clamp(70px, 10vw, 130px) 0;
+    padding: clamp(44px, 6vw, 72px) 0;
     text-align: center;
     background:
         linear-gradient(135deg, rgba(12, 43, 65, 0.98), rgba(5, 15, 25, 0.94)),
