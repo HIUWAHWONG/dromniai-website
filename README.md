@@ -23,7 +23,7 @@ Known large video files:
 From the project root run:
 
 ```bash
-cd /Users/sky-hawk/Downloads/about-the-company
+cd /Users/sky-hawk/Downloads/dromniai-website
 python3 -m http.server 8000
 ```
 
