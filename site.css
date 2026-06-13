@@ -362,6 +362,11 @@ ul {
     color: var(--color-muted);
 }
 
+.card-content h2 {
+    margin-bottom: 14px;
+    font-size: clamp(1.7rem, 2.5vw, 2.25rem);
+}
+
 .card-content .button {
     align-self: flex-start;
     margin-top: auto;

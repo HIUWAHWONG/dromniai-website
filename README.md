@@ -8,6 +8,7 @@ It does not require Node, React, Vue, or another application framework.
 
 - `index.html`: home page
 - `about-the-company/`: company profile
+- `platforms/`: overview of the three major product platforms
 - `our-team/`: leadership profiles
 - `dr400/`, `drf180/`, `du1100/`: product pages
 - `privacy/`: privacy policy

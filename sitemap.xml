@@ -1,3 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://dromniai.com</loc><changefreq>daily</changefreq><priority>1.00</priority></url><url><loc>https://dromniai.com/our-team</loc><changefreq>daily</changefreq><priority>0.80</priority></url><url><loc>https://dromniai.com/dr400</loc><changefreq>daily</changefreq><priority>0.80</priority></url><url><loc>https://dromniai.com/drf180</loc><changefreq>daily</changefreq><priority>0.80</priority></url><url><loc>https://dromniai.com/du1100</loc><changefreq>daily</changefreq><priority>0.80</priority></url><url><loc>https://dromniai.com/about-the-company</loc><changefreq>daily</changefreq><priority>0.80</priority></url><url><loc>https://dromniai.com/privacy</loc><changefreq>daily</changefreq><priority>0.80</priority></url></urlset>
+    <url>
+        <loc>https://dromniai.com/</loc>
+        <changefreq>daily</changefreq>
+        <priority>1.00</priority>
+    </url>
+    <url>
+        <loc>https://dromniai.com/about-the-company/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://dromniai.com/platforms/</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+    </url>
+    <url>
+        <loc>https://dromniai.com/our-team/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://dromniai.com/dr400/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://dromniai.com/drf180/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://dromniai.com/du1100/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://dromniai.com/privacy/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.30</priority>
+    </url>
+</urlset>

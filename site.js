@@ -5,6 +5,7 @@ if (headerTarget) {
     const links = [
         ["home", "/", "Home"],
         ["about", "/about-the-company/", "About"],
+        ["platforms", "/platforms/", "Platforms"],
         ["team", "/our-team/", "Our Team"],
         ["contact", "/#contact", "Contact"],
     ];
