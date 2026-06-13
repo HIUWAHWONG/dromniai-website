@@ -11,13 +11,13 @@ It does not require Node, React, Vue, or another application framework.
 - `our-team/`: leadership profiles
 - `dr400/`, `drf180/`, `du1100/`: product pages
 - `privacy/`: privacy policy
-- `assets/css/site.css`: all site layout, color, typography, and responsive styles
-- `assets/js/site.js`: shared header, footer, mobile menu, and current year
+- `site.css`: all site layout, color, typography, and responsive styles
+- `site.js`: shared header, footer, mobile menu, and current year
 - `images/`: existing site media
 
 ## Editing
 
-Edit page content in the relevant `index.html` file. Edit shared navigation or footer content in `assets/js/site.js`. Edit shared visual styles and responsive breakpoints in `assets/css/site.css`.
+Edit page content in the relevant `index.html` file. Edit shared navigation or footer content in `site.js`. Edit shared visual styles and responsive breakpoints in `site.css`.
 
 The header uses `position: sticky` and remains in normal document flow. Anchor targets use a shared scroll offset so page content does not appear underneath the navigation.
 
