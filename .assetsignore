@@ -1,0 +1,17 @@
+.git
+.github
+.gitignore
+.DS_Store
+.assetsignore
+README.md
+api.php
+wrangler.jsonc
+
+# Old page-builder assets are no longer used by the reconstructed site.
+bundles
+css
+js
+webcard
+
+# Legacy export video exceeds Cloudflare Workers' 25 MiB per-asset limit.
+images/0/23853478

@@ -1,41 +1,52 @@
-# About the Company
+# Dromni Website
 
-This project is a static website export built from an HTML/CSS/JS page builder.
+This is a static website with shared layout assets and page-specific HTML.
 
-## What it is
+It does not require Node, React, Vue, or another application framework.
 
-- A static site with `index.html` as the main entry point.
-- Uses bundled JavaScript under `webcard/static/` and `webcard/vendor/`.
-- Assets are served from static folders like `images/`, `css/`, and `js/`.
-- No `package.json` or build tool configuration is present in the root.
+## Structure
 
-## Large video assets
+- `index.html`: home page
+- `about-the-company/`: company profile
+- `our-team/`: leadership profiles
+- `dr400/`, `drf180/`, `du1100/`: product pages
+- `privacy/`: privacy policy
+- `assets/css/site.css`: all site layout, color, typography, and responsive styles
+- `assets/js/site.js`: shared header, footer, mobile menu, and current year
+- `images/`: existing site media
 
-The site includes MP4 background/video files in `images/0/...`.
+## Editing
 
-Known large video files:
-- `images/0/23853478/001-yN33_3Ei0z_3b0Vyg36QLg.mp4` ~ 44 MB
-- `images/0/24574314/02-AnOMRqenYqndDenm0uQtFA.mp4` ~ 23 MB
-- `images/0/23852866/ba05ea657d08b46c3fc886c50bde23e3-xOr8flurH9E7xbLQGGkgzQ.mp4` ~ 18 MB
+Edit page content in the relevant `index.html` file. Edit shared navigation or footer content in `assets/js/site.js`. Edit shared visual styles and responsive breakpoints in `assets/css/site.css`.
 
-## How to preview locally
+The header uses `position: sticky` and remains in normal document flow. Anchor targets use a shared scroll offset so page content does not appear underneath the navigation.
 
-From the project root run:
+The site uses absolute `/...` asset paths, so preview it through a local web server rather than opening files with `file://`.
 
-```bash
-cd /Users/sky-hawk/Downloads/dromniai-website
-python3 -m http.server 8000
+## Large Media
+
+The `images/0/` directory contains large MP4 background videos. The home page currently uses:
+
+- `images/0/24574314/02-AnOMRqenYqndDenm0uQtFA.mp4`
+
+Other exported videos remain in the media directory for future use.
+
+## Local Preview
+
+From the repository root:
+
+```sh
+python3 -m http.server 4173
 ```
 
-Then open in your browser:
+Then open `http://localhost:4173`.
 
-```
-http://127.0.0.1:8000/
-```
+## Cloudflare Workers
 
-> Do not rely on `file://` preview because the site uses absolute `/...` paths for assets.
+The site is deployed as static Worker assets using `wrangler.jsonc`.
 
-## Notes
+- Build command: leave blank
+- Deploy command: `npx wrangler deploy`
+- Root directory: repository root
 
-- This is a static website, not a Node/React/Vue/Next/Laravel application.
-- The home page loads from `index.html` and the rest of the pages are in subfolders like `dr400/`, `drf180/`, `du1100/`, `our-team/`, and `privacy/`.
+No `build-cloudflare.sh` file is required.

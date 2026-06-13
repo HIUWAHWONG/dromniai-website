@@ -1,0 +1,99 @@
+const page = document.body.dataset.page || "";
+
+const headerTarget = document.querySelector("[data-site-header]");
+if (headerTarget) {
+    const links = [
+        ["home", "/", "Home"],
+        ["about", "/about-the-company/", "About"],
+        ["team", "/our-team/", "Our Team"],
+        ["contact", "/#contact", "Contact"],
+    ];
+
+    const navigation = links
+        .map(([key, href, label]) => {
+            const current = key === page ? ' aria-current="page"' : "";
+            return `<li><a class="nav-link" href="${href}"${current}>${label}</a></li>`;
+        })
+        .join("");
+
+    headerTarget.innerHTML = `
+        <a class="skip-link" href="#main-content">Skip to main content</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="/" aria-label="Dromni home">
+                    <img src="/images/1024/16794555/dromni-FM_gFNly_wqWCfBXbHRdKg.png" alt="Dromni">
+                </a>
+                <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation">
+                    <span></span>
+                </button>
+                <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+                    <ul class="nav-list">${navigation}</ul>
+                </nav>
+            </div>
+        </header>
+    `;
+}
+
+const footerTarget = document.querySelector("[data-site-footer]");
+if (footerTarget) {
+    footerTarget.innerHTML = `
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="/" aria-label="Dromni home">
+                            <img src="/images/1024/16794555/dromni-FM_gFNly_wqWCfBXbHRdKg.png" alt="Dromni">
+                        </a>
+                        <p>Researching, developing, and manufacturing high-performance AI robotic platforms in the United States.</p>
+                    </div>
+                    <div class="footer-contact">
+                        <h2>Contact Information</h2>
+                        <p><strong>William Hou</strong><br>
+                            <a href="tel:+19179335655">(917) 933-5655</a><br>
+                            <a href="mailto:william@dromiai.com">william@dromiai.com</a>
+                        </p>
+                    </div>
+                </div>
+                <div class="footer-bar">
+                    <span>&copy; <span data-current-year></span> dromniai.com</span>
+                    <span class="footer-links"><a href="/privacy/">Privacy Policy</a></span>
+                </div>
+            </div>
+        </footer>
+    `;
+}
+
+document.querySelectorAll("[data-current-year]").forEach((element) => {
+    element.textContent = new Date().getFullYear();
+});
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".site-nav");
+
+const closeMenu = () => {
+    if (!menuToggle || !navigation) return;
+    menuToggle.setAttribute("aria-expanded", "false");
+    navigation.classList.remove("is-open");
+    document.body.classList.remove("menu-open");
+};
+
+if (menuToggle && navigation) {
+    menuToggle.addEventListener("click", () => {
+        const opening = menuToggle.getAttribute("aria-expanded") !== "true";
+        menuToggle.setAttribute("aria-expanded", String(opening));
+        navigation.classList.toggle("is-open", opening);
+        document.body.classList.toggle("menu-open", opening);
+    });
+
+    navigation.addEventListener("click", (event) => {
+        if (event.target.closest("a")) closeMenu();
+    });
+
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 900) closeMenu();
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeMenu();
+    });
+}
