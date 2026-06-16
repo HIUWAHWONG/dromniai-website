@@ -432,6 +432,10 @@ ul {
     border-radius: 16px;
 }
 
+.team-member-text {
+    grid-template-columns: 1fr;
+}
+
 .team-member img {
     width: 100%;
     aspect-ratio: 4 / 5;
@@ -484,17 +488,18 @@ ul {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: 60px;
+    grid-template-columns: minmax(180px, 0.7fr) minmax(360px, 1.25fr) minmax(260px, 0.75fr);
+    gap: 72px;
+    align-items: start;
 }
 
 .footer-brand img {
     width: 150px;
-    margin-bottom: 20px;
 }
 
-.footer-brand p {
-    max-width: 560px;
+.footer-tagline p {
+    max-width: 600px;
+    margin: 0;
 }
 
 .footer-contact h2 {

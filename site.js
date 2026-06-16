@@ -45,6 +45,8 @@ if (footerTarget) {
                         <a href="/" aria-label="Dromni home">
                             <img src="/images/1024/16794555/dromni-FM_gFNly_wqWCfBXbHRdKg.png" alt="Dromni">
                         </a>
+                    </div>
+                    <div class="footer-tagline">
                         <p>Researching, developing, and manufacturing high-performance AI robotic platforms in the United States.</p>
                     </div>
                     <div class="footer-contact">
