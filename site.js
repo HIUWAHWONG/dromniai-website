@@ -53,7 +53,7 @@ if (footerTarget) {
                         <h2>Contact Information</h2>
                         <p><strong>William Hou</strong><br>
                             <a href="tel:+19179335655">(917) 933-5655</a><br>
-                            <a href="mailto:william@dromiai.com">william@dromiai.com</a>
+                            <a href="mailto:william@dromniai.com">william@dromniai.com</a>
                         </p>
                     </div>
                 </div>
