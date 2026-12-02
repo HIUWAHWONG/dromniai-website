@@ -668,3 +668,103 @@ ul {
 .note { margin-top: 18px; color: var(--color-muted); font-size: 0.88rem; }
 .wide-img { width: 100%; border-radius: 18px; box-shadow: var(--shadow); }
 @media (max-width: 900px) { .cards-2 { grid-template-columns: 1fr; } }
+
+/* ---- Tech visual layer (2026-12) ---- */
+body {
+    background:
+        radial-gradient(1200px 600px at 85% -10%, rgba(53, 174, 226, 0.16), transparent 60%),
+        radial-gradient(900px 500px at -10% 30%, rgba(40, 90, 220, 0.14), transparent 60%),
+        radial-gradient(900px 600px at 110% 80%, rgba(0, 200, 255, 0.08), transparent 60%),
+        linear-gradient(180deg, #050c15 0%, #07111b 40%, #061019 100%);
+    background-color: #07111b;
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(120, 200, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(120, 200, 255, 0.05) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 50% 30%, #000 0%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 0%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
+}
+.section-alt {
+    position: relative;
+    background:
+        linear-gradient(180deg, rgba(53, 174, 226, 0.07), rgba(53, 174, 226, 0.02)),
+        rgba(12, 26, 40, 0.72);
+    border-top: 1px solid rgba(120, 210, 255, 0.12);
+    border-bottom: 1px solid rgba(120, 210, 255, 0.12);
+}
+.page-hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(700px 260px at 50% 120%, rgba(53, 174, 226, 0.35), transparent 70%),
+        linear-gradient(135deg, rgba(12, 43, 65, 0.95), rgba(5, 15, 25, 0.92)),
+        url("/images/1920/16794698/1-EVEHLHu1RkZSB-weE3BTow.png") center / cover;
+    border-bottom: 1px solid rgba(120, 210, 255, 0.25);
+}
+.page-hero::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #35aee2 30%, #7be8ff 50%, #35aee2 70%, transparent);
+    opacity: 0.8;
+}
+.site-header {
+    background: rgba(4, 11, 19, 0.78);
+    border-bottom: 1px solid rgba(120, 210, 255, 0.18);
+    box-shadow: 0 1px 0 rgba(53, 174, 226, 0.12), 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.site-header .container {
+    width: calc(100% - 64px);
+    max-width: 1560px;
+}
+.card, .tile, .stat, .table-wrap {
+    background: linear-gradient(160deg, rgba(25, 52, 76, 0.92), rgba(14, 30, 46, 0.92));
+    border-color: rgba(120, 210, 255, 0.2);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+.card:hover, .tile:hover, .stat:hover {
+    border-color: rgba(123, 232, 255, 0.55);
+    box-shadow: 0 0 0 1px rgba(53, 174, 226, 0.25), 0 18px 50px rgba(0, 0, 0, 0.4), 0 0 32px rgba(53, 174, 226, 0.18);
+}
+.card:hover { transform: translateY(-3px); }
+.stat strong {
+    background: linear-gradient(135deg, #7be8ff, #35aee2 55%, #3d7bf0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.eyebrow { text-shadow: 0 0 18px rgba(53, 174, 226, 0.45); }
+.button {
+    background: linear-gradient(135deg, #1aa3e0, #0b6fc0);
+    box-shadow: 0 6px 20px rgba(11, 131, 189, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+.button:hover, .button:focus-visible {
+    background: linear-gradient(135deg, #35c0f5, #1683d6);
+    box-shadow: 0 8px 28px rgba(53, 174, 226, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+/* product image helpers */
+.card.brand-mark { position: relative; }
+.card.brand-mark::before {
+    content: "";
+    position: absolute;
+    top: 14px; left: 14px;
+    z-index: 1;
+    width: 54px; height: 42px;
+    background: url("/images/2026/dromni-logo-tech.png") center / contain no-repeat;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+}
+.card img.img-contain {
+    object-fit: contain;
+    background: #ffffff;
+}
+@media (max-width: 680px) {
+    .site-header .container { width: calc(100% - 32px); }
+}
