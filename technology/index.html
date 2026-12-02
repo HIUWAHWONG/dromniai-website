@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Technology | Dromni</title>
+    <meta name="description" content="Dromni full-stack Physical AI: OMAC on-machine autonomy and DDOP back-end operations and compliance control for drones, unmanned vehicles and robots.">
+    <link rel="stylesheet" href="/g/fonts.css?family=Poppins:600,500%7CRoboto:300,700,italic&amp;subset=latin&amp;display=swap">
+    <link rel="stylesheet" href="/site.css?v=20261202-1">
+    <script src="/site.js?v=20261202-1" defer></script>
+</head>
+<body data-page="technology">
+    <div data-site-header></div>
+
+    <main id="main-content">
+        <header class="page-hero">
+            <div class="container">
+                <p class="eyebrow">Full-Stack Physical AI</p>
+                <h1>Technology</h1>
+                <p>From heavy-lift hardware to autonomy and operations: OMAC runs on the machine, DDOP controls missions and compliance in the back office, for drones, unmanned vehicles and robots.</p>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">The Problem</p>
+                    <h2>Smart machines don't add up to a smart fleet</h2>
+                    <p>Autonomy breaks at system scale. It is a system architecture problem, not a model problem.</p>
+                </div>
+                <div class="tiles">
+                    <div class="tile"><h3>No shared task language</h3><p>Each drone, vehicle or robot describes work its own way.</p></div>
+                    <div class="tile"><h3>No shared resource model</h3><p>Battery, links, sensors and compute are managed one machine at a time.</p></div>
+                    <div class="tile"><h3>No shared failure handling</h3><p>One lost link or low battery can stop the whole mission.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">The Platform</p>
+                    <h2>Two proprietary systems, one complete unmanned platform</h2>
+                </div>
+                <div class="cards cards-2">
+                    <article class="card">
+                        <div class="card-content">
+                            <p class="eyebrow">System 1 · On the Machine</p>
+                            <h2>OMAC</h2>
+                            <p>Low-level autonomous operation of drones, unmanned vehicles and robots: control, mission execution, replanning and AI models.</p>
+                            <a class="button" href="#omac">About OMAC</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-content">
+                            <p class="eyebrow">System 2 · In the Back Office</p>
+                            <h2>DDOP</h2>
+                            <p>Back-end data and operations control: aircraft, pilots, missions, North American compliance decisions and audit records.</p>
+                            <a class="button" href="#ddop">About DDOP</a>
+                        </div>
+                    </article>
+                </div>
+                <p class="note">Runs on Dromni heavy-lift drones and unmanned vehicles, plus partner platforms via PX4, ArduPilot, ROS2 and MAVLink.</p>
+            </div>
+        </section>
+
+        <!-- OMAC -->
+        <section class="section" id="omac">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">OMAC · On-Machine Autonomy</p>
+                    <h2>Every drone, vehicle and robot from one core</h2>
+                </div>
+                <div class="tiles">
+                    <div class="tile">
+                        <h3>Multi-vehicle</h3>
+                        <ul class="spec-list">
+                            <li>Drones, ground and surface vehicles, robot arms, legged robots, swarms</li>
+                            <li>ARM, x86, Snapdragon, PX4 / ArduPilot hardware</li>
+                            <li>Native ROS2 and MAVLink</li>
+                        </ul>
+                    </div>
+                    <div class="tile">
+                        <h3>AI planning and self-learning</h3>
+                        <ul class="spec-list">
+                            <li>AI mission planner for routes and obstacle avoidance</li>
+                            <li>Self-tuning PID and adaptive models online</li>
+                            <li>Fly → learn → deploy improved model, fleet-wide</li>
+                        </ul>
+                    </div>
+                    <div class="tile">
+                        <h3>Modular and scalable</h3>
+                        <ul class="spec-list">
+                            <li>Independent control, AI, safety and comms modules</li>
+                            <li>Plug in lidar, radar, SLAM, arms, custom payloads</li>
+                            <li>Single drone, swarm, edge cluster or cloud</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="split">
+                    <div>
+                        <p class="eyebrow">OMAC Architecture</p>
+                        <h2>Five layers, built for real-time control on edge hardware</h2>
+                        <ul class="layers">
+                            <li><strong>L5 Communication</strong> · MAVLink, telemetry, data logging</li>
+                            <li><strong>L4 AI integration</strong> · ML inference, adaptive tuning, anomaly detection</li>
+                            <li><strong>L3 Mission management</strong> · flight modes, safety monitoring, geofencing</li>
+                            <li><strong>L2 Core control</strong> · EKF state estimation, cascaded PID, sensor fusion</li>
+                            <li><strong>L1 Hardware abstraction</strong> · one interface to diverse platforms</li>
+                        </ul>
+                    </div>
+                    <img src="/images/2026/dr800-lift-links.jpg" alt="DR800 lifting cargo over mountains with redundant communication links" loading="lazy">
+                </div>
+                <div class="stats">
+                    <div class="stat"><strong>800 Hz</strong><span>Attitude control</span></div>
+                    <div class="stat"><strong>200 Hz</strong><span>IMU update</span></div>
+                    <div class="stat"><strong>24</strong><span>EKF states</span></div>
+                    <div class="stat"><strong>12</strong><span>Autonomous modes</span></div>
+                    <div class="stat"><strong>&lt;256 MB</strong><span>RAM footprint</span></div>
+                    <div class="stat"><strong>C++17</strong><span>Language</span></div>
+                </div>
+                <p class="note">Position control runs at 50 Hz.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Closed-Loop Runtime</p>
+                    <h2>Missions keep running when conditions change</h2>
+                </div>
+                <ol class="steps">
+                    <li><strong>Ingest</strong>Goal becomes a task graph</li>
+                    <li><strong>Schedule</strong>Match tasks to resources and limits</li>
+                    <li><strong>Dispatch</strong>Commands with acknowledgement</li>
+                    <li><strong>Monitor</strong>Telemetry and health feedback</li>
+                    <li><strong>Replan</strong>New plan, no restart</li>
+                </ol>
+                <p class="note">Replanning triggers: link loss, low battery, sensor degradation, task failure or timeout.</p>
+
+                <div class="section-heading" style="margin-top: 70px;">
+                    <p class="eyebrow">AI Integration</p>
+                    <h2>Any AI model plugs in; OMAC keeps execution safe</h2>
+                </div>
+                <ol class="steps">
+                    <li><strong>Perception</strong>Sensors and telemetry</li>
+                    <li><strong>VLM</strong>Goal → task graph + constraints</li>
+                    <li><strong>VLA</strong>Executable action graph</li>
+                    <li><strong>OMAC scheduler</strong>Resources, safety, priority</li>
+                    <li><strong>Hardware</strong>Physical execution</li>
+                </ol>
+                <p class="note">The learning loop: every mission logs telemetry, sensor streams and outcomes, which feed offline training and simulation replay. Fly → learn → improve → redeploy.</p>
+            </div>
+        </section>
+
+        <!-- DDOP -->
+        <section class="section section-alt" id="ddop">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">DDOP · Back-End Operations and Data Control</p>
+                    <h2>Missions, fleet data and every go/no-go decision</h2>
+                </div>
+                <ol class="steps">
+                    <li><strong>Create mission</strong>Pilot, aircraft, field, altitude</li>
+                    <li><strong>Verify aircraft</strong>FAA registration, Remote ID, insurance</li>
+                    <li><strong>Match constraints</strong>Airspace, ground rules, altitude</li>
+                    <li><strong>Check permissions</strong>Authorizations, ground access</li>
+                    <li><strong>Release decision</strong>With a traceable audit record</li>
+                </ol>
+                <img class="wide-img" style="margin-top: 36px;" src="/images/2026/ddop-dashboard.jpg" alt="DDOP flight operations overview dashboard" loading="lazy">
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">North American Compliance</p>
+                    <h2>Every rule layer is checked before a machine moves</h2>
+                </div>
+                <div class="table-wrap">
+                    <table class="spec-table">
+                        <thead><tr><th>Rule layer</th><th>What DDOP checks</th></tr></thead>
+                        <tbody>
+                            <tr><td>U.S. federal (FAA)</td><td>Part 107 altitude, UAS facility maps, authorizations, waivers</td></tr>
+                            <tr><td>Canada federal (Transport Canada)</td><td>Registration, pilot certificate, safety declaration (incl. 25–150 kg), NAV CANADA airspace authorization</td></tr>
+                            <tr><td>Aircraft</td><td>Registration, Remote ID, insurance, operating status</td></tr>
+                            <tr><td>State, province and local</td><td>Active restrictions and time windows</td></tr>
+                            <tr><td>Private property</td><td>Ground-operation permission</td></tr>
+                            <tr><td>Company policy</td><td>Operator rules, maintenance, records</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="note">One answer: can fly, needs authorization, needs ground permission, needs a waiver, or prohibited, with the reason on record.</p>
+            </div>
+        </section>
+
+        <!-- Full stack -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Proven on Real Hardware</p>
+                    <h2>OMAC runs on heavy-duty machines Dromni already builds</h2>
+                </div>
+                <div class="cards cards-2">
+                    <article class="card">
+                        <img src="/images/2026/mountain-lift.jpg" alt="Dromni heavy-lift drone carrying cargo over a mountain ridge" loading="lazy">
+                        <div class="card-content">
+                            <p class="eyebrow">DR800 Drone</p>
+                            <h2>Heavy-lift transport</h2>
+                            <p>300 kg max payload, 1.5 t max total thrust, 400 V platform with 14.4 kWh, 3,000 m plateau operation. Construction, mountains and rescue.</p>
+                            <a class="button" href="/platforms/#heavy-lift">See platforms</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="/images/2026/du1350.jpg" alt="DU1350 autonomous ground vehicle" loading="lazy">
+                        <div class="card-content">
+                            <p class="eyebrow">DU1350 Vehicle</p>
+                            <h2>Autonomous ground work</h2>
+                            <p>6×6 all-wheel drive, cm-level localization without GNSS, AI stereo obstacle detection. Orchards, greenhouses, construction and logistics.</p>
+                            <a class="button" href="/platforms/#ground">See platforms</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Why Dromni</p>
+                    <h2>Autonomy on the machine. Control and compliance in the back office.</h2>
+                </div>
+                <div class="tiles">
+                    <div class="tile">
+                        <h3>Open and intelligent</h3>
+                        <p>Native AI planning and self-improving adaptive control, with open ROS2 and MAVLink integration and white-label licensing for manufacturers.</p>
+                    </div>
+                    <div class="tile">
+                        <h3>Full stack</h3>
+                        <p>Own heavy-lift hardware, OMAC on the machine and DDOP in the back office, with a compliance engine running before every flight.</p>
+                    </div>
+                    <div class="tile">
+                        <h3>Data loop</h3>
+                        <p>Every mission on Dromni machines improves the models, and fleet-level recovery hands tasks off when a machine drops out.</p>
+                    </div>
+                    <div class="tile">
+                        <h3>Protected IP</h3>
+                        <p>A patent portfolio covering OMAC and DDOP, plus registered OMAC 1.0 software copyright with the U.S. Copyright Office.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Roadmap</p>
+                    <h2>From a working baseline to AI-native autonomy</h2>
+                </div>
+                <div class="tiles">
+                    <div class="tile">
+                        <span class="badge">2025 · Baseline</span>
+                        <p><strong>OMAC 1.0:</strong> multi-vehicle, AI framework, MAVLink, safety, geofencing.</p>
+                        <p><strong>DDOP 1.1:</strong> roles, compliance engine, audit records.</p>
+                    </div>
+                    <div class="tile">
+                        <span class="badge">2026–2027 · AI Integration</span>
+                        <p><strong>OMAC 2.0:</strong> swarm, vision, 5G/LTE, 3D avoidance, auto-charging.</p>
+                        <p><strong>DDOP on AWS:</strong> live FAA data, PostGIS maps, documents.</p>
+                    </div>
+                    <div class="tile">
+                        <span class="badge">2028+ · AI-Native</span>
+                        <p>Natural language to mission, vision-language-action execution and swarm intelligence.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="contact" data-site-footer></div>
+</body>
+</html>

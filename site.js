@@ -6,6 +6,7 @@ if (headerTarget) {
         ["home", "/", "Home"],
         ["about", "/about-the-company/", "About"],
         ["platforms", "/platforms/", "Platforms"],
+        ["technology", "/technology/", "Technology"],
         ["team", "/our-team/", "Our Team"],
         ["contact", "/#contact", "Contact"],
     ];
@@ -22,7 +23,7 @@ if (headerTarget) {
         <header class="site-header">
             <div class="container header-inner">
                 <a class="brand" href="/" aria-label="Dromni home">
-                    <img src="/images/1024/16794555/dromni-FM_gFNly_wqWCfBXbHRdKg.png" alt="Dromni">
+                    <img src="/images/2026/dromni-logo-tech.png" alt="Dromni">
                 </a>
                 <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation">
                     <span></span>
@@ -43,7 +44,7 @@ if (footerTarget) {
                 <div class="footer-grid">
                     <div class="footer-brand">
                         <a href="/" aria-label="Dromni home">
-                            <img src="/images/1024/16794555/dromni-FM_gFNly_wqWCfBXbHRdKg.png" alt="Dromni">
+                            <img src="/images/2026/dromni-logo-tech.png" alt="Dromni">
                         </a>
                     </div>
                     <div class="footer-tagline">
