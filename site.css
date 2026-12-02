@@ -55,6 +55,7 @@ h2,
 h3 {
     margin-top: 0;
     font-family: "Poppins", Arial, sans-serif;
+    font-weight: 600;
     line-height: 1.16;
 }
 
@@ -641,19 +642,19 @@ ul {
 .spec-list { display: grid; gap: 6px; margin: 0 0 22px; padding: 0; list-style: none; }
 .spec-list li { position: relative; padding-left: 18px; color: var(--color-muted); font-size: 0.95rem; }
 .spec-list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 7px; height: 7px; border-radius: 2px; background: var(--color-accent); }
-.badge { display: inline-block; margin-bottom: 10px; padding: 3px 10px; color: #bfeeff; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; background: rgba(53, 174, 226, 0.16); border: 1px solid rgba(53, 174, 226, 0.45); border-radius: 999px; }
+.badge { display: inline-block; align-self: flex-start; margin-bottom: 10px; padding: 3px 10px; color: #bfeeff; font-family: "Poppins", Arial, sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; background: rgba(53, 174, 226, 0.16); border: 1px solid rgba(53, 174, 226, 0.45); border-radius: 999px; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-top: 36px; }
 .stat { padding: 20px; text-align: center; background: var(--color-surface-alt); border: 1px solid var(--color-border); border-radius: 12px; }
-.stat strong { display: block; color: var(--color-accent); font-family: "Poppins", Arial, sans-serif; font-size: clamp(1.4rem, 2.4vw, 1.9rem); white-space: nowrap; line-height: 1.2; }
+.stat strong { display: block; color: var(--color-accent); font-family: "Poppins", Arial, sans-serif; font-size: clamp(1.4rem, 2.4vw, 1.9rem); font-weight: 600; white-space: nowrap; line-height: 1.2; }
 .stat span { color: var(--color-muted); font-size: 0.88rem; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
 .tile { padding: 26px; background: var(--color-surface-alt); border: 1px solid var(--color-border); border-radius: 14px; }
-.tile h3 { margin-top: 0; margin-bottom: 10px; font-size: 1.2rem; }
+.tile h3 { margin-top: 0; font-weight: 600; margin-bottom: 10px; font-size: 1.2rem; }
 .tile p { margin: 0 0 10px; color: var(--color-muted); }
 .table-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: 12px; }
 .spec-table { width: 100%; border-collapse: collapse; min-width: 520px; }
 .spec-table th, .spec-table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--color-border); }
-.spec-table thead th { color: var(--color-accent); font-family: "Poppins", Arial, sans-serif; font-size: 0.9rem; background: var(--color-surface-alt); }
+.spec-table thead th { color: var(--color-accent); font-family: "Poppins", Arial, sans-serif; font-size: 0.9rem; font-weight: 600; background: var(--color-surface-alt); }
 .spec-table tbody tr:last-child td { border-bottom: 0; }
 .spec-table td { color: var(--color-muted); }
 .spec-table td:first-child { color: var(--color-text); }
