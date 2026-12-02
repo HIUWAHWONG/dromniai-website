@@ -59,7 +59,7 @@ if (footerTarget) {
                 </div>
                 <div class="footer-bar">
                     <span>&copy; <span data-current-year></span> dromniai.com</span>
-                    <span class="footer-links"><a href="/privacy/">Privacy Policy</a></span>
+                    <span class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/mail" target="_blank" rel="noopener">Staff Mail</a></span>
                 </div>
             </div>
         </footer>
