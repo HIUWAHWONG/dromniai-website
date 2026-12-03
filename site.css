@@ -1074,3 +1074,8 @@ h1, h2 { text-wrap: balance; }
 @media (max-width: 680px) { .map-wrap { padding: 10px; } .map-legend { position: static; margin-top: 10px; } }
 @media (prefers-reduced-motion: reduce) { .arc, .hub-ring { animation: none; } }
 @media (max-width: 680px) { body[data-page="markets"] .stats { grid-template-columns: repeat(3, 1fr); gap: 8px; } body[data-page="markets"] .stat { padding: 14px 8px; } body[data-page="markets"] .stat strong { font-size: 1.15rem; white-space: normal; } }
+
+.page-hero-img { background: linear-gradient(135deg, rgba(10, 30, 50, 0.82), rgba(10, 28, 46, 0.55)), var(--hero-img) center 40% / cover; }
+.fig { margin: 0; }
+.fig img { width: 100%; border-radius: 16px; border: 1px solid rgba(120,210,255,0.2); box-shadow: var(--shadow); }
+.fig figcaption { margin-top: 10px; color: var(--color-muted); font-size: 0.85rem; text-align: center; }
