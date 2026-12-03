@@ -1174,3 +1174,7 @@ body[data-page="manufacturing"] .split:has(.plan-fig) { grid-template-columns: 1
   .tech-fig { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-left: -20px; margin-right: -20px; padding: 0 20px 8px; }
   .tech-fig svg { min-width: 780px; }
 }
+.tiles.tiles-compact { grid-template-columns: repeat(4, minmax(0,1fr)) !important; }
+.tiles-compact .tile h3 { margin-bottom: 6px; }
+.tiles-compact .tile p { margin: 0; }
+@media (max-width: 900px) { .tiles.tiles-compact { grid-template-columns: repeat(2, minmax(0,1fr)) !important; } }
