@@ -21,6 +21,11 @@
         <priority>0.80</priority>
     </url>
     <url>
+        <loc>https://dromniai.com/manufacturing/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+    <url>
         <loc>https://dromniai.com/markets/</loc>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>

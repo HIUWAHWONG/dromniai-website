@@ -8,6 +8,7 @@ if (headerTarget) {
         ["platforms", "/platforms/", "Platforms"],
         ["technology", "/technology/", "Technology"],
         ["markets", "/markets/", "Markets"],
+        ["manufacturing", "/manufacturing/", "Manufacturing"],
         ["team", "/our-team/", "Our Team"],
         ["contact", "/#contact", "Contact"],
     ];
