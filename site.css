@@ -1046,3 +1046,31 @@ h1, h2 { text-wrap: balance; }
     .hx-inner { padding-top: 40px; }
     .hx-stats { margin-bottom: 30px; }
 }
+
+@media (max-width: 700px) { .hero-slide:first-child img { object-position: 70% 50%; } }
+
+/* ---- World map (Markets, Team) ---- */
+.map-wrap { position: relative; padding: 24px; background: radial-gradient(800px 360px at 50% 40%, rgba(53,174,226,0.14), transparent 70%), linear-gradient(160deg, rgba(25,52,76,0.7), rgba(12,28,44,0.7)); border: 1px solid rgba(120,210,255,0.2); border-radius: 20px; }
+.world-map { display: block; width: 100%; height: auto; }
+.m-base path { fill: rgba(150, 190, 215, 0.16); stroke: rgba(150, 200, 230, 0.18); stroke-width: 0.4; }
+.m-hi path { fill: url(#mg); stroke: rgba(200, 245, 255, 0.6); stroke-width: 0.5; opacity: 0.92; }
+.arc { fill: none; stroke: #7be8ff; stroke-width: 1.2; stroke-dasharray: 4 6; opacity: 0.7; animation: arcFlow 3s linear infinite; }
+@keyframes arcFlow { to { stroke-dashoffset: -40; } }
+.hub-core { fill: #ffffff; }
+.hub-ring { fill: none; stroke: #7be8ff; stroke-width: 1.5; transform-box: fill-box; transform-origin: center; animation: hubPulse 2.4s ease-out infinite; }
+.hub-hq .hub-core { fill: #ffd166; } .hub-hq .hub-ring { stroke: #ffd166; }
+@keyframes hubPulse { 0% { transform: scale(0.6); opacity: 1; } 100% { transform: scale(2.6); opacity: 0; } }
+.map-legend { position: absolute; left: 28px; bottom: 22px; display: flex; gap: 18px; margin: 0; padding: 0; list-style: none; color: var(--color-muted); font-size: 0.85rem; }
+.map-legend i { display: inline-block; width: 10px; height: 10px; margin-right: 7px; border-radius: 50%; vertical-align: middle; }
+.lg-hq { background: #ffd166; } .lg-on { background: linear-gradient(135deg, #7be8ff, #4d7cff); }
+.map-compact { padding: 14px; }
+.regions { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; }
+.region { position: relative; padding: 24px; background: linear-gradient(160deg, rgba(34,68,98,0.92), rgba(20,42,64,0.92)); border: 1px solid rgba(120,210,255,0.2); border-radius: 16px; transition: border-color .25s, transform .25s, box-shadow .25s; }
+.region:hover { transform: translateY(-3px); border-color: rgba(123,232,255,0.55); box-shadow: 0 0 30px rgba(53,174,226,0.18); }
+.region-dot { display: block; width: 10px; height: 10px; margin-bottom: 14px; border-radius: 50%; background: #7be8ff; box-shadow: 0 0 0 5px rgba(123,232,255,0.15); }
+.region h3 { margin: 0 0 8px; font-size: 1.2rem; }
+.region p { margin: 0; color: var(--color-muted); font-size: 0.95rem; }
+.m-hi path.lit { opacity: 1; filter: brightness(1.25); }
+@media (max-width: 680px) { .map-wrap { padding: 10px; } .map-legend { position: static; margin-top: 10px; } }
+@media (prefers-reduced-motion: reduce) { .arc, .hub-ring { animation: none; } }
+@media (max-width: 680px) { body[data-page="markets"] .stats { grid-template-columns: repeat(3, 1fr); gap: 8px; } body[data-page="markets"] .stat { padding: 14px 8px; } body[data-page="markets"] .stat strong { font-size: 1.15rem; white-space: normal; } }

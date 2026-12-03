@@ -7,6 +7,7 @@ if (headerTarget) {
         ["about", "/about-the-company/", "About"],
         ["platforms", "/platforms/", "Platforms"],
         ["technology", "/technology/", "Technology"],
+        ["markets", "/markets/", "Markets"],
         ["team", "/our-team/", "Our Team"],
         ["contact", "/#contact", "Contact"],
     ];
@@ -137,4 +138,11 @@ document.querySelectorAll("[data-gal]").forEach((gal) => {
     if ("IntersectionObserver" in window) {
         new IntersectionObserver((es) => es.forEach((e) => (e.isIntersecting ? start() : stop())), { threshold: 0.3 }).observe(gal);
     } else { start(); }
+});
+
+// Markets: highlight a region on the map when its card is hovered
+document.querySelectorAll(".region[data-r]").forEach((card) => {
+    const paths = document.querySelectorAll(`.world-map .m-${card.dataset.r}`);
+    card.addEventListener("mouseenter", () => paths.forEach((p) => p.classList.add("lit")));
+    card.addEventListener("mouseleave", () => paths.forEach((p) => p.classList.remove("lit")));
 });
