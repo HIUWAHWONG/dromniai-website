@@ -989,3 +989,8 @@ body[data-page="home"] .hx { margin-top: calc(-1 * var(--header-height)); paddin
 .gal:hover .gal-nav, .gal:focus-within .gal-nav { opacity: 1; }
 @media (hover: none) { .gal-nav { opacity: 0.8; } }
 @media (prefers-reduced-motion: reduce) { .gal img { transition: none; transform: none !important; } }
+
+/* Refined monochrome metallic lockup */
+.brand img { width: auto; height: 46px; max-height: none; filter: none; }
+.footer-brand img { width: 220px; height: auto; }
+@media (max-width: 680px) { .brand img { width: auto; height: 38px; } }

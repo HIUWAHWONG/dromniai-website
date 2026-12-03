@@ -23,7 +23,7 @@ if (headerTarget) {
         <header class="site-header">
             <div class="container header-inner">
                 <a class="brand" href="/" aria-label="Dromni home">
-                    <img src="/images/2026/dromni-logo-tech.png" alt="Dromni">
+                    <img src="/images/2026/dromni-logo-white.png?v=1" alt="Dromni">
                 </a>
                 <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation">
                     <span></span>
@@ -44,7 +44,7 @@ if (footerTarget) {
                 <div class="footer-grid">
                     <div class="footer-brand">
                         <a href="/" aria-label="Dromni home">
-                            <img src="/images/2026/dromni-logo-tech.png" alt="Dromni">
+                            <img src="/images/2026/dromni-logo-white.png?v=1" alt="Dromni">
                         </a>
                     </div>
                     <div class="footer-tagline">

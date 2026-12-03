@@ -36,11 +36,6 @@
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://dromniai.com/du1100/</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.80</priority>
-    </url>
-    <url>
         <loc>https://dromniai.com/privacy/</loc>
         <changefreq>yearly</changefreq>
         <priority>0.30</priority>
