@@ -1146,3 +1146,14 @@ body[data-page="manufacturing"] .split:has(.plan-fig) { grid-template-columns: 1
 
 .mfg-plan { display: grid; gap: 34px; }
 .mfg-plan .fig img { border-radius: 18px; }
+
+/* About rows */
+.about-row { align-items: center; }
+.about-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 18px; border: 1px solid rgba(120,210,255,0.2); box-shadow: var(--shadow); }
+@media (min-width: 901px) { .about-rev > div { order: 2; } .about-rev > img { order: 1; } }
+/* Team collage (decorative) */
+.team-collage { position: relative; display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; min-height: 420px; }
+.team-collage img { width: 100%; height: 100%; object-fit: cover; border-radius: 16px; border: 1px solid rgba(120,210,255,0.2); box-shadow: var(--shadow); }
+.tc-a { grid-row: 1 / 3; }
+.tc-tag { position: absolute; left: 14px; bottom: 14px; padding: 8px 14px; color: #eaf6fb; font-family: "Space Grotesk", Arial, sans-serif; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.06em; background: rgba(6,18,32,0.65); border: 1px solid rgba(123,232,255,0.35); border-radius: 999px; backdrop-filter: blur(8px); }
+@media (max-width: 680px) { .team-collage { min-height: 300px; } }
