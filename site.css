@@ -975,3 +975,17 @@ body[data-page="home"] .hx { margin-top: calc(-1 * var(--header-height)); paddin
 .sol { min-height: 340px; }
 .sol img { object-position: center 20%; }
 .sol::before { background: linear-gradient(180deg, rgba(8, 22, 36, 0) 35%, rgba(8, 22, 36, 0.92) 80%); }
+
+/* Product image galleries */
+.gal { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0d1e30; }
+.gal img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.9s ease, transform 6s ease; transform: scale(1.0); }
+.gal img.on { opacity: 1; transform: scale(1.025); }
+.gal-tall { border-radius: 18px; box-shadow: var(--shadow); aspect-ratio: 16 / 11; }
+.gal-dots { position: absolute; left: 0; right: 0; bottom: 10px; z-index: 2; display: flex; justify-content: center; gap: 6px; }
+.gal-dots button { width: 22px; height: 3px; padding: 0; border: 0; border-radius: 2px; background: rgba(255,255,255,0.45); cursor: pointer; transition: background 0.3s, width 0.3s; }
+.gal-dots button.on { width: 34px; background: #7be8ff; }
+.gal-nav { position: absolute; top: 50%; z-index: 2; width: 34px; height: 34px; margin-top: -17px; border: 1px solid rgba(123,232,255,0.4); border-radius: 50%; color: #fff; font-size: 18px; line-height: 1; background: rgba(6,18,32,0.5); backdrop-filter: blur(6px); cursor: pointer; opacity: 0; transition: opacity 0.25s; }
+.gal-nav.prev { left: 10px; } .gal-nav.next { right: 10px; }
+.gal:hover .gal-nav, .gal:focus-within .gal-nav { opacity: 1; }
+@media (hover: none) { .gal-nav { opacity: 0.8; } }
+@media (prefers-reduced-motion: reduce) { .gal img { transition: none; transform: none !important; } }

@@ -101,3 +101,40 @@ if (menuToggle && navigation) {
         if (event.key === "Escape") closeMenu();
     });
 }
+
+// Product image galleries: auto crossfade, pause on hover, dots + arrows
+document.querySelectorAll("[data-gal]").forEach((gal) => {
+    const imgs = [...gal.querySelectorAll("img")];
+    if (imgs.length < 2) { imgs[0] && imgs[0].classList.add("on"); return; }
+    let i = 0, timer = null;
+    const dots = document.createElement("div");
+    dots.className = "gal-dots";
+    imgs.forEach((_, k) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.setAttribute("aria-label", `Show image ${k + 1}`);
+        b.addEventListener("click", () => { show(k); restart(); });
+        dots.appendChild(b);
+    });
+    const mk = (cls, label, txt, step) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = `gal-nav ${cls}`; b.setAttribute("aria-label", label); b.textContent = txt;
+        b.addEventListener("click", (e) => { e.preventDefault(); show(i + step); restart(); });
+        return b;
+    };
+    gal.append(dots, mk("prev", "Previous image", "‹", -1), mk("next", "Next image", "›", 1));
+    function show(n) {
+        i = (n + imgs.length) % imgs.length;
+        imgs.forEach((im, k) => im.classList.toggle("on", k === i));
+        [...dots.children].forEach((d, k) => d.classList.toggle("on", k === i));
+        const nxt = imgs[(i + 1) % imgs.length]; if (nxt.loading === "lazy") nxt.loading = "eager";
+    }
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function start() { if (!reduce && !timer) timer = setInterval(() => show(i + 1), 5000 + Math.random() * 1500); }
+    function stop() { clearInterval(timer); timer = null; }
+    function restart() { stop(); start(); }
+    gal.addEventListener("mouseenter", stop); gal.addEventListener("mouseleave", start);
+    show(0);
+    if ("IntersectionObserver" in window) {
+        new IntersectionObserver((es) => es.forEach((e) => (e.isIntersecting ? start() : stop())), { threshold: 0.3 }).observe(gal);
+    } else { start(); }
+});
