@@ -1,3 +1,5 @@
 /cgi-sys/defaultwebpage.cgi / 200
 /mail https://privateemail.com 302
 /webmail https://privateemail.com 302
+/du300 /du450/ 301
+/du300/ /du450/ 301
