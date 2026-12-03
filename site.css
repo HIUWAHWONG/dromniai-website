@@ -751,15 +751,23 @@ body::before {
     box-shadow: 0 8px 28px rgba(53, 174, 226, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
 }
 /* product image helpers */
-.card.brand-mark { position: relative; }
-.card.brand-mark::before {
+.card.brand-mark, .brand-wrap { position: relative; }
+.card.brand-mark::before, .brand-wrap::before {
     content: "";
     position: absolute;
-    top: 14px; left: 14px;
+    top: 12px; left: 12px;
     z-index: 1;
-    width: 54px; height: 42px;
-    background: url("/images/2026/dromni-logo-tech.png") center / contain no-repeat;
-    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+    width: 76px; height: 60px;
+    padding: 6px 8px;
+    box-sizing: border-box;
+    background: rgba(5, 14, 23, 0.55) url("/images/2026/dromni-logo-tech.png") center / contain no-repeat;
+    background-origin: content-box;
+    background-clip: border-box;
+    border: 1px solid rgba(123, 232, 255, 0.35);
+    border-radius: 10px;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
 }
 .card img.img-contain {
     object-fit: contain;
