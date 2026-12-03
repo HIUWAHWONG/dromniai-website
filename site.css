@@ -1079,3 +1079,20 @@ h1, h2 { text-wrap: balance; }
 .fig { margin: 0; }
 .fig img { width: 100%; border-radius: 16px; border: 1px solid rgba(120,210,255,0.2); box-shadow: var(--shadow); }
 .fig figcaption { margin-top: 10px; color: var(--color-muted); font-size: 0.85rem; text-align: center; }
+
+/* ---- Coming Soon ---- */
+.soon-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; color: #ffe6a8; font-family: "Space Grotesk", Arial, sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
+    background: rgba(255, 209, 102, 0.12); border: 1px solid rgba(255, 209, 102, 0.5); border-radius: 999px; backdrop-filter: blur(8px); }
+.soon-badge i { width: 8px; height: 8px; border-radius: 50%; background: #ffd166; animation: soonPulse 1.8s infinite; }
+@keyframes soonPulse { 0% { box-shadow: 0 0 0 0 rgba(255, 209, 102, 0.7); } 70% { box-shadow: 0 0 0 9px rgba(255, 209, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 209, 102, 0); } }
+.soon-wrap { position: relative; }
+.soon-wrap > .soon-badge { position: absolute; top: 14px; left: 14px; z-index: 3; }
+.soon-note { margin: 10px 0 0; color: var(--color-muted); font-size: 0.82rem; text-align: center; }
+.soon-band { position: relative; overflow: hidden; isolation: isolate; padding: 120px 0; }
+.soon-band > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+.soon-band::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(6, 18, 32, 0.9) 0%, rgba(6, 18, 32, 0.65) 45%, rgba(6, 18, 32, 0.1) 80%); }
+.soon-inner { max-width: 1200px; }
+.soon-inner h2 { margin: 18px 0 12px; font-size: clamp(2rem, 4vw, 3.2rem); max-width: 620px; }
+.soon-inner p { max-width: 520px; margin: 0 0 26px; color: #d2e0e8; }
+@media (max-width: 680px) { .soon-band { padding: 70px 0; } .soon-band::before { background: linear-gradient(180deg, rgba(6,18,32,0.88), rgba(6,18,32,0.55)); } }
+@media (prefers-reduced-motion: reduce) { .soon-badge i { animation: none; } }
