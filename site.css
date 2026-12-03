@@ -994,3 +994,42 @@ body[data-page="home"] .hx { margin-top: calc(-1 * var(--header-height)); paddin
 .brand img { width: auto; height: 46px; max-height: none; filter: none; }
 .footer-brand img { width: 220px; height: auto; }
 @media (max-width: 680px) { .brand img { width: auto; height: 38px; } }
+
+/* ---- Mobile refinement (2026-12-02) ---- */
+h1, h2 { text-wrap: balance; }
+@media (max-width: 680px) {
+    :root { --header-height: 64px; }
+    .brand img { height: 32px; }
+    .menu-toggle { width: 44px; height: 44px; }
+    .hx-chip { margin-bottom: 18px; padding: 6px 12px; font-size: 0.68rem; letter-spacing: 0.12em; }
+    .chip-extra { display: none; }
+    .hx h1 { font-size: 1.78rem; line-height: 1.12; margin-bottom: 16px; }
+    .hx-mission { height: 4.4em; margin-bottom: 18px; font-size: 0.98rem; }
+    .hx-sub { display: none; }
+    .hx-actions { flex-wrap: nowrap; gap: 10px; }
+    .hx-actions .button { flex: 1 1 0; min-height: 46px; padding: 10px 12px; font-size: 0.92rem; white-space: nowrap; }
+    .hx-inner { padding: 34px 0 18px; }
+    .hx-dots { margin-top: 22px; }
+    .hx-dots span { width: 30px; }
+    .hx-stats { margin-bottom: 22px; }
+    .hx-stats > div { padding: 14px 16px; }
+    .hx-stats strong { font-size: 1.5rem; }
+    .hx-stats span { font-size: 0.74rem; line-height: 1.35; display: block; }
+    .hx-shade { background:
+        linear-gradient(180deg, rgba(6, 18, 32, 0.86) 0%, rgba(6, 18, 32, 0.7) 42%, rgba(6, 18, 32, 0.15) 68%, rgba(13, 30, 48, 0.96) 100%); }
+    .hero-slide img { object-position: 76% 72%; }
+    .page-hero { padding: 40px 0; }
+    .page-hero h1, .product-intro h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.62rem; }
+    .card-content h2 { font-size: 1.5rem; }
+    .section { padding: 56px 0; }
+    .section-heading { margin-bottom: 26px; }
+    .eyebrow { font-size: 0.72rem; letter-spacing: 0.16em; }
+    .why-card, .tile { padding: 22px; }
+    .sol { min-height: 280px; }
+    .cta-actions .button { flex: 1 1 100%; }
+    .footer-brand img { width: 180px; }
+}
+
+.m-hide { font-style: normal; }
+@media (max-width: 680px) { .m-hide { display: none; } }
