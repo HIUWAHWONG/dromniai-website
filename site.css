@@ -1143,3 +1143,6 @@ body[data-page="manufacturing"] .split:has(.plan-fig) { grid-template-columns: 1
 .plan .bt { fill: #ffd4c8; font-size: 14px; }
 .plan .exit { fill: #ff6b4a; }
 .plan .bat .zs { font-size: 10px; }
+
+.mfg-plan { display: grid; gap: 34px; }
+.mfg-plan .fig img { border-radius: 18px; }
