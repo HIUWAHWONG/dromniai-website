@@ -1,16 +1,21 @@
 const page = document.body.dataset.page || "";
+const LANG = location.pathname.startsWith("/es/") || location.pathname === "/es" ? "es" : "en";
+const P = LANG === "es" ? "/es" : "";
+const T = (en, es) => (LANG === "es" ? es : en);
+const enPath = LANG === "es" ? location.pathname.replace(/^\/es(\/|$)/, "/") : location.pathname;
+const esPath = "/es" + (enPath === "/" ? "/" : enPath);
 
 const headerTarget = document.querySelector("[data-site-header]");
 if (headerTarget) {
     const links = [
-        ["home", "/", "Home"],
-        ["about", "/about-the-company/", "About"],
-        ["platforms", "/platforms/", "Platforms"],
-        ["technology", "/technology/", "Technology"],
-        ["markets", "/markets/", "Markets"],
-        ["manufacturing", "/manufacturing/", "Manufacturing"],
-        ["team", "/our-team/", "Our Team"],
-        ["contact", "/#contact", "Contact"],
+        ["home", P + "/", T("Home", "Inicio")],
+        ["about", P + "/about-the-company/", T("About", "Empresa")],
+        ["platforms", P + "/platforms/", T("Platforms", "Plataformas")],
+        ["technology", P + "/technology/", T("Technology", "Tecnología")],
+        ["markets", P + "/markets/", T("Markets", "Mercados")],
+        ["manufacturing", P + "/manufacturing/", T("Manufacturing", "Fabricación")],
+        ["team", P + "/our-team/", T("Our Team", "Equipo")],
+        ["contact", P + "/#contact", T("Contact", "Contacto")],
     ];
 
     const navigation = links
@@ -21,10 +26,10 @@ if (headerTarget) {
         .join("");
 
     headerTarget.innerHTML = `
-        <a class="skip-link" href="#main-content">Skip to main content</a>
+        <a class="skip-link" href="#main-content">${T("Skip to main content", "Ir al contenido principal")}</a>
         <header class="site-header">
             <div class="container header-inner">
-                <a class="brand" href="/" aria-label="Dromni home">
+                <a class="brand" href="${P}/" aria-label="${T("Dromni home", "Inicio de Dromni")}">
                     <img src="/images/2026/dromni-logo-white.png?v=1" alt="Dromni">
                 </a>
                 <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation">
@@ -33,6 +38,10 @@ if (headerTarget) {
                 <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
                     <ul class="nav-list">${navigation}</ul>
                 </nav>
+                <div class="lang-switch" role="group" aria-label="${T("Language", "Idioma")}">
+                    <a href="${enPath}${location.hash}" lang="en" hreflang="en"${LANG === "en" ? ' aria-current="true"' : ""}>EN</a>
+                    <a href="${esPath}${location.hash}" lang="es" hreflang="es"${LANG === "es" ? ' aria-current="true"' : ""}>ES</a>
+                </div>
             </div>
         </header>
     `;
@@ -45,15 +54,15 @@ if (footerTarget) {
             <div class="container">
                 <div class="footer-grid">
                     <div class="footer-brand">
-                        <a href="/" aria-label="Dromni home">
+                        <a href="${P}/" aria-label="${T("Dromni home", "Inicio de Dromni")}">
                             <img src="/images/2026/dromni-logo-white.png?v=1" alt="Dromni">
                         </a>
                     </div>
                     <div class="footer-tagline">
-                        <p>Researching, developing, and manufacturing high-performance AI robotic platforms in the United States.</p>
+                        <p>${T("Researching, developing, and manufacturing high-performance AI robotic platforms in the United States.", "Investigamos, desarrollamos y fabricamos plataformas robóticas de IA de alto rendimiento en Estados Unidos.")}</p>
                     </div>
                     <div class="footer-contact">
-                        <h2>Contact Information</h2>
+                        <h2>${T("Contact Information", "Información de contacto")}</h2>
                         <p><strong>William Hou</strong><br>
                             <a href="tel:+19179335655">(917) 933-5655</a><br>
                             <a href="mailto:william@dromniai.com">william@dromniai.com</a>
@@ -62,7 +71,7 @@ if (footerTarget) {
                 </div>
                 <div class="footer-bar">
                     <span>&copy; <span data-current-year></span> dromniai.com</span>
-                    <span class="footer-links"><a href="/privacy/">Privacy Policy</a><a href="/mail" target="_blank" rel="noopener">Staff Mail</a></span>
+                    <span class="footer-links"><a href="${P}/privacy/">${T("Privacy Policy", "Política de privacidad")}</a><a href="/mail" target="_blank" rel="noopener">${T("Staff Mail", "Correo del personal")}</a></span>
                 </div>
             </div>
         </footer>
@@ -113,7 +122,7 @@ document.querySelectorAll("[data-gal]").forEach((gal) => {
     dots.className = "gal-dots";
     imgs.forEach((_, k) => {
         const b = document.createElement("button");
-        b.type = "button"; b.setAttribute("aria-label", `Show image ${k + 1}`);
+        b.type = "button"; b.setAttribute("aria-label", `${T("Show image", "Mostrar imagen")} ${k + 1}`);
         b.addEventListener("click", () => { show(k); restart(); });
         dots.appendChild(b);
     });
@@ -123,7 +132,7 @@ document.querySelectorAll("[data-gal]").forEach((gal) => {
         b.addEventListener("click", (e) => { e.preventDefault(); show(i + step); restart(); });
         return b;
     };
-    gal.append(dots, mk("prev", "Previous image", "‹", -1), mk("next", "Next image", "›", 1));
+    gal.append(dots, mk("prev", T("Previous image", "Imagen anterior"), "‹", -1), mk("next", T("Next image", "Imagen siguiente"), "›", 1));
     function show(n) {
         i = (n + imgs.length) % imgs.length;
         imgs.forEach((im, k) => im.classList.toggle("on", k === i));

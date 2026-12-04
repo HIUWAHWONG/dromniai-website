@@ -55,4 +55,59 @@
         <changefreq>yearly</changefreq>
         <priority>0.30</priority>
     </url>
+<url>
+        <loc>https://dromniai.com/es/</loc>
+        <changefreq>daily</changefreq>
+        <priority>1.00</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/about-the-company/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/platforms/</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/drf400/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/du450/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/manufacturing/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/markets/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/technology/</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/our-team/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/dr400/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+<url>
+        <loc>https://dromniai.com/es/privacy/</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.30</priority>
+    </url>
 </urlset>
