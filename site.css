@@ -1378,3 +1378,8 @@ html[lang="ja"] .page-hero h1, html[lang="zh-Hant"] .page-hero h1 { letter-spaci
   .nav-cta { width: 100%; justify-content: center; height: 46px; }
 }
 @media (max-width: 900px) { .site-nav.is-open { background: #050e17; backdrop-filter: none; } }
+.sub-wide .sub-panel > ul { grid-template-columns: 1fr 1fr; gap: 4px 10px; min-width: 600px; }
+.sub-col { list-style: none; }
+.sub-col > ul { margin: 0; padding: 0; list-style: none; }
+.sub-head { margin: 6px 12px 4px; font: 600 11px/1 "Space Grotesk", Inter, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #7be8ff; }
+@media (max-width: 900px) { .sub-head { margin: 10px 8px 2px; } }

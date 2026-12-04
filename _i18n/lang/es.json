@@ -116,7 +116,6 @@
  "Looking ahead": "Mirando al futuro",
  "Dromni plans to reinvest operating cash flow into swarm-intelligence research, domestic manufacturing capacity, and multi-platform coordination networks. The broader vision is to set an industry benchmark for cross-domain robotic platforms, enabling aerial and land agents to cooperate, safeguard lives, protect critical assets, and make urban and industrial operations safer and more efficient.": "Dromni planea reinvertir el flujo de caja operativo en investigación de inteligencia de enjambre, capacidad de fabricación nacional y redes de coordinación multiplataforma. La visión más amplia es establecer un referente en la industria de plataformas robóticas entre dominios, permitiendo que agentes aéreos y terrestres cooperen, salven vidas, protejan activos críticos y hagan más seguras y eficientes las operaciones urbanas e industriales.",
  "Platforms | Dromni": "Plataformas | Dromni",
- "Dromni heavy-lift drones and autonomous ground robots: DR800, DR450, DR240, DR 400, DRF400, DU450 and DU1350.": "Drones de carga pesada y robots terrestres autónomos de Dromni: DR800, DR450, DR240, DR 400, DRF400, DU450 y DU1350.",
  "DR800 heavy-lift drone, view 1": "Dron de carga pesada DR800, vista 1",
  "DR800 heavy-lift drone, view 2": "Dron de carga pesada DR800, vista 2",
  "DR800 heavy-lift drone, view 3": "Dron de carga pesada DR800, vista 3",
@@ -852,5 +851,6 @@
  "Timeout": "Tiempo agotado",
  "Every mission logs telemetry, sensor streams and outcomes for offline training and simulation": "Cada misión registra telemetría, flujos de sensores y resultados para entrenamiento fuera de línea y simulación",
  "Dromni launches its new multilingual website": "Dromni lanza su nuevo sitio web multilingüe",
- "The redesigned dromniai.com brings every platform, our OMAC and DDOP technology, and the upcoming Manufacturing Center into one place, now in seven languages for customers in the Americas, Europe, Central Asia and the Asia-Pacific.": "El renovado dromniai.com reúne todas las plataformas, nuestra tecnología OMAC y DDOP y el próximo Centro de Fabricación en un solo lugar, ahora en siete idiomas para clientes de América, Europa, Asia Central y Asia-Pacífico."
+ "The redesigned dromniai.com brings every platform, our OMAC and DDOP technology, and the upcoming Manufacturing Center into one place, now in seven languages for customers in the Americas, Europe, Central Asia and the Asia-Pacific.": "El renovado dromniai.com reúne todas las plataformas, nuestra tecnología OMAC y DDOP y el próximo Centro de Fabricación en un solo lugar, ahora en siete idiomas para clientes de América, Europa, Asia Central y Asia-Pacífico.",
+ "Dromni heavy-lift drones and autonomous ground robots: DR800, DR450, DR 400, DRF400, DR240, DU1350 and DU450.": "Drones de carga pesada y robots terrestres autónomos de Dromni: DR800, DR450, DR 400, DRF400, DR240, DU1350 y DU450."
 }
