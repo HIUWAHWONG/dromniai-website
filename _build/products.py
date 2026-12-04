@@ -1,7 +1,7 @@
 """Generate product detail pages from one template.  python3 _build/products.py"""
 import os, json, html
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V='20261204-13'
+V='20261204-14'
 ORDER=['dr800','dr450','dr400','drf400','dr240','du1350','du450']
 CARD={  # name, category, thumb, url  (for cross-sell)
  'dr800':('DR800','Heavy-lift UAV · 300 kg','/images/2026/g/dr800-1.webp','/dr800/'),
@@ -35,7 +35,7 @@ ADV='''        <section class="section section-alt">
                     <h2>More than a machine</h2>
                 </div>
                 <div class="adv">
-                    <a class="adv-card" href="/technology/"><img class="adv-logo" src="/images/2026/brand/omac-icon.svg" alt="" width="46" height="46"><h3>OMAC autonomy on board</h3><p>Real-time control, mission replanning and AI models, with DDOP checking every flight rule before take-off.</p><span class="adv-more">Explore the technology →</span></a>
+                    <a class="adv-card" href="/technology/"><img class="adv-logo" src="/images/2026/brand/omac-icon.svg?v=2" alt="" width="46" height="46"><h3>OMAC autonomy on board</h3><p>Real-time control, mission replanning and AI models, with DDOP checking every flight rule before take-off.</p><span class="adv-more">Explore the technology →</span></a>
                     <a class="adv-card" href="/manufacturing/"><span class="adv-ic"><svg viewBox="0 0 24 24"><path d="M3 21V9l6 4V9l6 4V5h6v16zM3 21h18"/></svg></span><h3>Built and supported in the U.S.</h3><p>Assembly, testing, certification, spare parts and training from our Manufacturing Center in New Jersey.</p><span class="adv-more">About the Manufacturing Center →</span></a>
                     <a class="adv-card" href="/downloads/{pid}-spec-sheet.pdf" download><span class="adv-ic"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M12 11v6m0 0-3-3m3 3 3-3"/></svg></span><h3>{name} spec sheet</h3><p>Every key specification on one page, ready to share with your team.</p><span class="adv-more">Download PDF →</span></a>
                 </div>
