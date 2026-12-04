@@ -1,0 +1,8 @@
+{
+ "es": {"name": "Español", "html": "es", "og": "es_ES", "floor": {"Final Assembly":"Ensamblaje final","Gas Station":"Estación de gas","Receiving":"Recepción","Shipping":"Envíos","Subassembly":"Subensamblaje","Testing & Packing":"Pruebas y embalaje","Truck Court":"Patio de camiones","Warehouse":"Almacén"}},
+ "pt": {"name": "Português", "html": "pt", "og": "pt_BR", "floor": {"Final Assembly":"Montagem final","Gas Station":"Estação de gás","Receiving":"Recebimento","Shipping":"Expedição","Subassembly":"Submontagem","Testing & Packing":"Testes e embalagem","Truck Court":"Pátio de caminhões","Warehouse":"Armazém"}},
+ "ru": {"name": "Русский", "html": "ru", "og": "ru_RU", "floor": {"Final Assembly":"Финальная сборка","Gas Station":"Газовая станция","Receiving":"Приёмка","Shipping":"Отгрузка","Subassembly":"Узловая сборка","Testing & Packing":"Испытания и упаковка","Truck Court":"Площадка для грузовиков","Warehouse":"Склад"}},
+ "ja": {"name": "日本語", "html": "ja", "og": "ja_JP", "floor": {"Final Assembly":"最終組立","Gas Station":"ガスステーション","Receiving":"入荷","Shipping":"出荷","Subassembly":"サブアセンブリ","Testing & Packing":"検査・梱包","Truck Court":"トラックヤード","Warehouse":"倉庫"}},
+ "id": {"name": "Bahasa Indonesia", "html": "id", "og": "id_ID", "floor": {"Final Assembly":"Perakitan akhir","Gas Station":"Stasiun gas","Receiving":"Penerimaan","Shipping":"Pengiriman","Subassembly":"Subperakitan","Testing & Packing":"Pengujian & pengemasan","Truck Court":"Area truk","Warehouse":"Gudang"}},
+ "zh-hant": {"name": "繁體中文", "html": "zh-Hant", "og": "zh_TW", "floor": {"Final Assembly":"總裝","Gas Station":"氣站","Receiving":"收貨","Shipping":"出貨","Subassembly":"部件組裝","Testing & Packing":"測試與包裝","Truck Court":"卡車場","Warehouse":"倉庫"}}
+}

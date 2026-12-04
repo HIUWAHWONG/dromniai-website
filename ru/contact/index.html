@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Контакты | Dromni</title>
+<meta content="Запросите коммерческое предложение, демонстрацию или обсудите партнёрство. Свяжитесь с командой Dromni." name="description"/>
+<link href="https://dromniai.com/ru/contact/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Dromni" property="og:site_name"/>
+<meta content="Контакты | Dromni" property="og:title"/>
+<meta content="Запросите коммерческое предложение, демонстрацию или обсудите партнёрство. Свяжитесь с командой Dromni." property="og:description"/>
+<meta content="https://dromniai.com/ru/contact/" property="og:url"/>
+<meta content="https://dromniai.com/images/og/contact.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/site.css?v=20261204-5" rel="stylesheet"/>
+<script defer="" src="/site.js?v=20261204-4"></script>
+
+<link rel="alternate" hreflang="en" href="https://dromniai.com/contact/"><link rel="alternate" hreflang="es" href="https://dromniai.com/es/contact/"><link rel="alternate" hreflang="pt" href="https://dromniai.com/pt/contact/"><link rel="alternate" hreflang="ru" href="https://dromniai.com/ru/contact/"><link rel="alternate" hreflang="ja" href="https://dromniai.com/ja/contact/"><link rel="alternate" hreflang="id" href="https://dromniai.com/id/contact/"><link rel="alternate" hreflang="zh-Hant" href="https://dromniai.com/zh-hant/contact/"><link rel="alternate" hreflang="x-default" href="https://dromniai.com/contact/">
+</head>
+<body data-page="contact">
+<div data-site-header=""></div>
+<main id="main-content">
+<header class="page-hero">
+<div class="container">
+<p class="eyebrow">Контакты</p>
+<h1>Давайте обсудим вашу задачу</h1>
+<p>Расскажите, что нужно перевезти, обработать или куда добраться. Инженер ответит в течение одного рабочего дня.</p>
+</div>
+</header>
+<section class="section">
+<div class="container contact-grid">
+<form class="contact-form" id="inquiry" novalidate="">
+<div class="cf-row">
+<label><span>Имя</span><input autocomplete="name" name="name" required=""/></label>
+<label><span>Компания</span><input autocomplete="organization" name="company"/></label>
+</div>
+<div class="cf-row">
+<label><span>Эл. почта</span><input autocomplete="email" name="email" required="" type="email"/></label>
+<label><span>Телефон</span><input autocomplete="tel" name="phone" type="tel"/></label>
+</div>
+<div class="cf-row">
+<label><span>Меня интересует</span>
+<select name="topic">
+<option value="quote">Коммерческое предложение</option>
+<option value="demo">Демонстрация</option>
+<option value="partner">Партнёрство или дистрибуция</option>
+<option value="tech">Технологии OMAC / DDOP</option>
+<option value="mfg">Новости о производственном центре</option>
+<option value="other">Другое</option>
+</select>
+</label>
+<label><span>Платформа</span>
+<select name="platform">
+<option value="">Пока не знаю</option>
+<option>DR800</option><option>DR450</option><option>DR240</option><option>DR 400</option><option>DRF400</option><option>DU450</option><option>DU1350</option>
+</select>
+</label>
+</div>
+<label><span>Страна или регион</span><input autocomplete="country-name" name="country"/></label>
+<label><span>Сообщение</span><textarea name="message" placeholder="Ваша площадка, груз, расстояние, рельеф и сроки" required="" rows="6"></textarea></label>
+<input aria-hidden="true" autocomplete="off" class="cf-hp" name="_honey" tabindex="-1" type="text"/>
+<div class="cf-actions">
+<button class="button" type="submit">Отправить</button>
+<p class="cf-note">Отправляя сообщение, вы соглашаетесь с условиями документа <a href="/ru/privacy/">Политика конфиденциальности</a>.</p>
+</div>
+<p aria-live="polite" class="cf-status" role="status"></p>
+</form>
+<aside class="contact-side">
+<div class="tile">
+<h3>Продажи и партнёрство</h3>
+<p><strong>William Hou</strong><br/><a href="tel:+19179335655">(917) 933-5655</a><br/><a href="mailto:william@dromniai.com">william@dromniai.com</a></p>
+</div>
+<div class="tile">
+<h3>Штаб-квартира</h3>
+<p>Будущая штаб-квартира и производственный центр<br/>Нью-Джерси, США</p>
+</div>
+<div class="tile">
+<h3>Время ответа</h3>
+<p>Мы отвечаем в течение одного рабочего дня, с понедельника по пятницу.</p>
+</div>
+</aside>
+</div>
+</section>
+</main>
+<div data-site-footer="" id="contact"></div>
+<script>
+    (function () {
+        var f = document.getElementById("inquiry"); if (!f) return;
+        var es = document.documentElement.lang === "es";
+        var msg = es ? {ok: "¡Gracias! Recibimos su mensaje y le responderemos en un día hábil.", err: "No se pudo enviar. Escríbanos a william@dromniai.com.", req: "Complete su nombre, correo y mensaje.", sending: "Enviando…"}
+                     : {ok: "Thank you! We received your message and will reply within one business day.", err: "Sending failed. Please email william@dromniai.com.", req: "Please fill in your name, email, and message.", sending: "Sending…"};
+        var q = new URLSearchParams(location.search);
+        if (q.get("topic")) f.topic.value = q.get("topic");
+        if (q.get("platform")) f.platform.value = q.get("platform");
+        f.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var st = f.querySelector(".cf-status"), btn = f.querySelector("button");
+            if (!f.name.value.trim() || !f.email.checkValidity() || !f.email.value || !f.message.value.trim()) { st.textContent = msg.req; st.className = "cf-status err"; return; }
+            if (f._honey.value) return;
+            var data = Object.fromEntries(new FormData(f).entries());
+            data._subject = "Website inquiry: " + f.topic.options[f.topic.selectedIndex].text + (data.platform ? " · " + data.platform : "");
+            data._template = "table"; data._captcha = "false"; data.page = location.href;
+            btn.disabled = true; st.textContent = msg.sending; st.className = "cf-status";
+            fetch("https://formsubmit.co/ajax/william@dromniai.com", {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(data)})
+                .then(function (r) { return r.json(); })
+                .then(function (j) { if (String(j.success) === "true") { f.reset(); st.textContent = msg.ok; st.className = "cf-status ok"; } else throw 0; })
+                .catch(function () { st.textContent = msg.err; st.className = "cf-status err"; })
+                .finally(function () { btn.disabled = false; });
+        });
+    })();
+    </script>
+</body>
+</html>

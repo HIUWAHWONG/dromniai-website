@@ -4,12 +4,9 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-S=json.load(open(os.path.join(R,'_i18n','strings.json'))); D={}
-for f in ['es1','es2','es3','es4']:
-    ns={}; exec(open(os.path.join(R,'_i18n',f+'.py')).read(),ns); D.update(ns[[k for k in ns if k.startswith('ES')][0]])
-TR={S[i]:v for i,v in D.items()}
+DICTS={c:json.load(open(os.path.join(R,'_i18n','lang',c+'.json'))) for c in ['es','pt','ru','ja','id','zh-hant']}
 def t(x,lang):
-    k=re.sub(r'\s+',' ',x).strip(); return TR.get(k,k) if lang=='es' else k
+    k=re.sub(r'\s+',' ',x).strip(); return DICTS[lang].get(k,k) if lang in DICTS else k
 def b64(p):
     p=os.path.join(R,p.lstrip('/').split('?')[0]); ext='jpeg' if p.endswith('.jpg') else p.rsplit('.',1)[1]
     return f'data:image/{ext};base64,'+base64.b64encode(open(p,'rb').read()).decode()
@@ -23,8 +20,13 @@ def table_html(tbl,lang):
     return f'<table>{rows}</table>'
 EXTRA={'dr450':[('platforms/index.html','#dr450-versions table')],'drf400':[('drf400/index.html','table')],'du450':[('du450/index.html','table')]}
 L={'en':{'key':'Key specifications','best':'Best for','detail':'Technical data','contact':'Contact','note':'Specifications are subject to change without notice. Actual performance varies with payload, altitude, temperature and weather.','sheet':'Product spec sheet'},
+   'pt':{'key':'Especificações principais','best':'Ideal para','detail':'Dados técnicos','contact':'Contato','note':'As especificações podem mudar sem aviso prévio. O desempenho real varia conforme carga, altitude, temperatura e clima.','sheet':'Ficha técnica'},
+   'ru':{'key':'Основные характеристики','best':'Применение','detail':'Технические данные','contact':'Контакты','note':'Характеристики могут быть изменены без уведомления. Фактические показатели зависят от нагрузки, высоты, температуры и погоды.','sheet':'Технический паспорт'},
+   'ja':{'key':'主な仕様','best':'最適な用途','detail':'技術データ','contact':'お問い合わせ','note':'仕様は予告なく変更されることがあります。実際の性能は積載量、高度、気温、天候により異なります。','sheet':'製品仕様書'},
+   'id':{'key':'Spesifikasi utama','best':'Ideal untuk','detail':'Data teknis','contact':'Kontak','note':'Spesifikasi dapat berubah tanpa pemberitahuan. Kinerja aktual bervariasi menurut muatan, ketinggian, suhu, dan cuaca.','sheet':'Lembar spesifikasi'},
+   'zh-hant':{'key':'主要規格','best':'適用場景','detail':'技術數據','contact':'聯絡方式','note':'規格如有變更，恕不另行通知。實際性能依載重、海拔、溫度與天氣而異。','sheet':'產品規格書'},
    'es':{'key':'Especificaciones clave','best':'Ideal para','detail':'Datos técnicos','contact':'Contacto','note':'Las especificaciones pueden cambiar sin previo aviso. El rendimiento real varía según carga, altitud, temperatura y clima.','sheet':'Hoja de especificaciones'}}
-CSS='''@page{size:Letter;margin:36px 0}@page:first{margin:0 0 36px 0}*{box-sizing:border-box}body{margin:0;font-family:"Inter","Helvetica Neue",Arial,sans-serif;color:#0d1b2e;-webkit-print-color-adjust:exact}
+CSS='''@page{size:Letter;margin:36px 0}@page:first{margin:0 0 36px 0}*{box-sizing:border-box}body{margin:0;font-family:"Inter","Noto Sans CJK JP","Noto Sans CJK TC","Helvetica Neue",Arial,sans-serif;color:#0d1b2e;-webkit-print-color-adjust:exact}
 .top{background:linear-gradient(120deg,#07162a,#0d2a4d 60%,#123a68);color:#fff;padding:34px 44px 26px;position:relative}
 .top img.logo{height:34px}.top .sheet{position:absolute;right:44px;top:42px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#7be8ff}
 .top .eb{margin:26px 0 4px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7be8ff}.top h1{margin:0;font-size:44px;letter-spacing:-.01em;font-family:"Space Grotesk","Inter",sans-serif}
@@ -55,7 +57,7 @@ def build(pid,lang):
 {f'<div class="detail"><h2>{l["detail"]}</h2>{tables}</div>' if tables else ''}</div>
 <div class="foot"><span>{l['note']}</span><span><b>dromniai.com</b></span></div></body></html>'''
     return html
-out={'en':os.path.join(R,'downloads'),'es':os.path.join(R,'es','downloads')}
+out={'en':os.path.join(R,'downloads')}; out.update({c:os.path.join(R,c,'downloads') for c in DICTS})
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page()
     for lang,d in out.items():

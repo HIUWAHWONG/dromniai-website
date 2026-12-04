@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Kontak | Dromni</title>
+<meta content="Minta penawaran, jadwalkan demo, atau tanyakan tentang kemitraan. Hubungi tim Dromni." name="description"/>
+<link href="https://dromniai.com/id/contact/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Dromni" property="og:site_name"/>
+<meta content="Kontak | Dromni" property="og:title"/>
+<meta content="Minta penawaran, jadwalkan demo, atau tanyakan tentang kemitraan. Hubungi tim Dromni." property="og:description"/>
+<meta content="https://dromniai.com/id/contact/" property="og:url"/>
+<meta content="https://dromniai.com/images/og/contact.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="id_ID" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/site.css?v=20261204-5" rel="stylesheet"/>
+<script defer="" src="/site.js?v=20261204-4"></script>
+
+<link rel="alternate" hreflang="en" href="https://dromniai.com/contact/"><link rel="alternate" hreflang="es" href="https://dromniai.com/es/contact/"><link rel="alternate" hreflang="pt" href="https://dromniai.com/pt/contact/"><link rel="alternate" hreflang="ru" href="https://dromniai.com/ru/contact/"><link rel="alternate" hreflang="ja" href="https://dromniai.com/ja/contact/"><link rel="alternate" hreflang="id" href="https://dromniai.com/id/contact/"><link rel="alternate" hreflang="zh-Hant" href="https://dromniai.com/zh-hant/contact/"><link rel="alternate" hreflang="x-default" href="https://dromniai.com/contact/">
+</head>
+<body data-page="contact">
+<div data-site-header=""></div>
+<main id="main-content">
+<header class="page-hero">
+<div class="container">
+<p class="eyebrow">Kontak</p>
+<h1>Mari diskusikan misi Anda</h1>
+<p>Sampaikan apa yang perlu Anda angkut, semprot, atau jangkau. Seorang insinyur akan membalas dalam satu hari kerja.</p>
+</div>
+</header>
+<section class="section">
+<div class="container contact-grid">
+<form class="contact-form" id="inquiry" novalidate="">
+<div class="cf-row">
+<label><span>Nama</span><input autocomplete="name" name="name" required=""/></label>
+<label><span>Perusahaan</span><input autocomplete="organization" name="company"/></label>
+</div>
+<div class="cf-row">
+<label><span>Email</span><input autocomplete="email" name="email" required="" type="email"/></label>
+<label><span>Telepon</span><input autocomplete="tel" name="phone" type="tel"/></label>
+</div>
+<div class="cf-row">
+<label><span>Saya tertarik dengan</span>
+<select name="topic">
+<option value="quote">Penawaran harga</option>
+<option value="demo">Demo</option>
+<option value="partner">Kemitraan atau distribusi</option>
+<option value="tech">Teknologi OMAC / DDOP</option>
+<option value="mfg">Kabar terbaru Pusat Manufaktur</option>
+<option value="other">Lainnya</option>
+</select>
+</label>
+<label><span>Platform</span>
+<select name="platform">
+<option value="">Belum yakin</option>
+<option>DR800</option><option>DR450</option><option>DR240</option><option>DR 400</option><option>DRF400</option><option>DU450</option><option>DU1350</option>
+</select>
+</label>
+</div>
+<label><span>Negara atau wilayah</span><input autocomplete="country-name" name="country"/></label>
+<label><span>Pesan</span><textarea name="message" placeholder="Lokasi, muatan, jarak, medan, dan jadwal waktu Anda" required="" rows="6"></textarea></label>
+<input aria-hidden="true" autocomplete="off" class="cf-hp" name="_honey" tabindex="-1" type="text"/>
+<div class="cf-actions">
+<button class="button" type="submit">Kirim pesan</button>
+<p class="cf-note">Dengan mengirim, Anda menyetujui <a href="/id/privacy/">Kebijakan Privasi</a>.</p>
+</div>
+<p aria-live="polite" class="cf-status" role="status"></p>
+</form>
+<aside class="contact-side">
+<div class="tile">
+<h3>Penjualan &amp; kemitraan</h3>
+<p><strong>William Hou</strong><br/><a href="tel:+19179335655">(917) 933-5655</a><br/><a href="mailto:william@dromniai.com">william@dromniai.com</a></p>
+</div>
+<div class="tile">
+<h3>Kantor Pusat</h3>
+<p>Kantor pusat dan Pusat Manufaktur mendatang<br/>New Jersey, Amerika Serikat</p>
+</div>
+<div class="tile">
+<h3>Waktu respons</h3>
+<p>Kami membalas dalam satu hari kerja, Senin hingga Jumat.</p>
+</div>
+</aside>
+</div>
+</section>
+</main>
+<div data-site-footer="" id="contact"></div>
+<script>
+    (function () {
+        var f = document.getElementById("inquiry"); if (!f) return;
+        var es = document.documentElement.lang === "es";
+        var msg = es ? {ok: "¡Gracias! Recibimos su mensaje y le responderemos en un día hábil.", err: "No se pudo enviar. Escríbanos a william@dromniai.com.", req: "Complete su nombre, correo y mensaje.", sending: "Enviando…"}
+                     : {ok: "Thank you! We received your message and will reply within one business day.", err: "Sending failed. Please email william@dromniai.com.", req: "Please fill in your name, email, and message.", sending: "Sending…"};
+        var q = new URLSearchParams(location.search);
+        if (q.get("topic")) f.topic.value = q.get("topic");
+        if (q.get("platform")) f.platform.value = q.get("platform");
+        f.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var st = f.querySelector(".cf-status"), btn = f.querySelector("button");
+            if (!f.name.value.trim() || !f.email.checkValidity() || !f.email.value || !f.message.value.trim()) { st.textContent = msg.req; st.className = "cf-status err"; return; }
+            if (f._honey.value) return;
+            var data = Object.fromEntries(new FormData(f).entries());
+            data._subject = "Website inquiry: " + f.topic.options[f.topic.selectedIndex].text + (data.platform ? " · " + data.platform : "");
+            data._template = "table"; data._captcha = "false"; data.page = location.href;
+            btn.disabled = true; st.textContent = msg.sending; st.className = "cf-status";
+            fetch("https://formsubmit.co/ajax/william@dromniai.com", {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(data)})
+                .then(function (r) { return r.json(); })
+                .then(function (j) { if (String(j.success) === "true") { f.reset(); st.textContent = msg.ok; st.className = "cf-status ok"; } else throw 0; })
+                .catch(function () { st.textContent = msg.err; st.className = "cf-status err"; })
+                .finally(function () { btn.disabled = false; });
+        });
+    })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>テクノロジー | Dromni</title>
+<meta content="Dromniのフルスタック・フィジカルAI：ドローン、無人車両、ロボット向けの機上自律制御OMACと、バックエンドの運用・コンプライアンス管理DDOP。" name="description"/>
+<link href="https://dromniai.com/ja/technology/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Dromni" property="og:site_name"/>
+<meta content="テクノロジー | Dromni" property="og:title"/>
+<meta content="Dromniのフルスタック・フィジカルAI：ドローン、無人車両、ロボット向けの機上自律制御OMACと、バックエンドの運用・コンプライアンス管理DDOP。" property="og:description"/>
+<meta content="https://dromniai.com/ja/technology/" property="og:url"/>
+<meta content="https://dromniai.com/images/og/technology.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="ja_JP" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/site.css?v=20261204-5" rel="stylesheet"/>
+<script defer="" src="/site.js?v=20261204-4"></script>
+
+<link rel="alternate" hreflang="en" href="https://dromniai.com/technology/"><link rel="alternate" hreflang="es" href="https://dromniai.com/es/technology/"><link rel="alternate" hreflang="pt" href="https://dromniai.com/pt/technology/"><link rel="alternate" hreflang="ru" href="https://dromniai.com/ru/technology/"><link rel="alternate" hreflang="ja" href="https://dromniai.com/ja/technology/"><link rel="alternate" hreflang="id" href="https://dromniai.com/id/technology/"><link rel="alternate" hreflang="zh-Hant" href="https://dromniai.com/zh-hant/technology/"><link rel="alternate" hreflang="x-default" href="https://dromniai.com/technology/">
+</head>
+<body data-page="technology">
+<div data-site-header=""></div>
+<main id="main-content">
+<header class="page-hero">
+<div class="container">
+<p class="eyebrow">フルスタック・フィジカルAI</p>
+<h1>テクノロジー</h1>
+<p>Dromniのすべての機体を支えるソフトウェア。OMACが機体の飛行・走行を担い、DDOPがミッションを計画し、稼働前にルールをチェックします。</p>
+</div>
+</header>
+<section class="section">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">課題</p>
+<h2>賢い機体を集めても、賢いフリートにはならない</h2>
+<p>ロボット1台の運用は簡単です。しかし、異なる機種が混在するフリートを安全に運用するのは困難です。Dromniはその課題を解決します。</p>
+</div>
+<div class="tiles">
+<div class="tile"><h3>共通のタスク言語がない</h3><p>ドローン、車両、ロボットがそれぞれ独自の方法で作業を記述しています。</p></div>
+<div class="tile"><h3>共通のリソースモデルがない</h3><p>バッテリー、通信リンク、センサー、演算資源が機体ごとに個別管理されています。</p></div>
+<div class="tile"><h3>共通の障害対応がない</h3><p>1つのリンク切断やバッテリー低下が、ミッション全体を停止させかねません。</p></div>
+</div>
+</div>
+</section>
+<section class="section section-alt">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">プラットフォーム</p>
+<h2>2つの独自システムで、完全な無人プラットフォームを実現</h2>
+</div>
+<div class="cards cards-2">
+<article class="card">
+<div class="card-content">
+<p class="eyebrow">システム1 · 機体側</p>
+<h2>OMAC</h2>
+<p>ドローン、無人車両、ロボットの低レベル自律運用：制御、ミッション実行、再計画、AIモデル。</p>
+<a class="button" href="#omac">OMACについて</a>
+</div>
+</article>
+<article class="card">
+<div class="card-content">
+<p class="eyebrow">システム2 · バックオフィス</p>
+<h2>DDOP</h2>
+<p>バックエンドのデータ・運用管理：機体、操縦者、ミッション、北米のコンプライアンス判定、監査記録。</p>
+<a class="button" href="#ddop">DDOPについて</a>
+</div>
+</article>
+</div>
+<figure aria-label="プラットフォーム構成：バックオフィスのDDOPが、セキュアなリンクを介してUAV、UGV、ロボット、パートナーのオートパイロット上で動作するOMACと接続" class="tx tx-arch">
+<p class="tx-kicker">DROMNI 無人プラットフォーム</p>
+<div class="tx-tier"><div class="tx-node tx-core"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.1 9.2 4.5 4.5 0 0 0 7 18z"></path></svg></span><div><b>DDOP</b><span>バックオフィス運用・データ管理</span></div></div>
+<div class="tx-grid4 tx-feed"><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"></path></svg></span><div><b>ミッション</b><span>計画 · 承認</span></div></div><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"></ellipse><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"></path></svg></span><div><b>フリートデータ</b><span>機体 · 操縦者</span></div></div><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6L12 3z"></path><path d="m8.8 12.2 2.2 2.2 4.2-4.4"></path></svg></span><div><b>コンプライアンス</b><span>FAA · TC · 地方</span></div></div><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"></path></svg></span><div><b>監査</b><span>記録 · ログ</span></div></div></div></div>
+<div class="tx-link"><i class="tx-beam"></i><i class="tx-beam tx-rev"></i><span><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0M8 12a4 4 0 0 1 8 0"></path><circle cx="12" cy="12" r="1.5"></circle><path d="M12 13.5V21"></path></svg></span>セキュアリンク · LTE / 5G · メッシュ · 衛星通信</span></div>
+<div class="tx-tier"><div class="tx-node tx-core"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><rect height="12" rx="2" width="12" x="6" y="6"></rect><path d="M9.5 9.5h5v5h-5zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path></svg></span><div><b>OMAC</b><span>機上自律制御コア</span></div></div>
+<div class="tx-grid4 tx-feed"><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2.5"></circle><circle cx="19" cy="5" r="2.5"></circle><circle cx="5" cy="19" r="2.5"></circle><circle cx="19" cy="19" r="2.5"></circle><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"></path><rect height="5" rx="1.2" width="5" x="9.5" y="9.5"></rect></svg></span><div><b>UAV</b><span>DRシリーズ</span></div></div><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><rect height="7" rx="2" width="18" x="3" y="8"></rect><circle cx="7" cy="18" r="2"></circle><circle cx="12" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle><path d="M8 8V5h8v3"></path></svg></span><div><b>UGV</b><span>DUシリーズ</span></div></div><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 20h8M8 20v-4l4-6 6 2M12 10l-2-4"></path><circle cx="12" cy="10" r="1.6"></circle><circle cx="8" cy="16" r="1.6"></circle><path d="m18 12 2 2M18 12l1-3"></path></svg></span><div><b>ロボット</b><span>パートナープラットフォーム</span></div></div><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"></path></svg></span><div><b>オートパイロット</b><span>PX4 · ArduPilot · ROS2</span></div></div></div></div>
+</figure>
+<p class="note">Dromniの大型ドローンと無人車両に加え、PX4、ArduPilot、ROS2、MAVLinkを介してパートナープラットフォームでも動作します。</p>
+</div>
+</section>
+<!-- OMAC -->
+<section class="section" id="omac">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">OMAC · 機上自律制御</p>
+<h2>あらゆるドローン、車両、ロボットをひとつのコアで</h2>
+</div>
+<div class="tiles">
+<div class="tile">
+<h3>マルチビークル</h3>
+<ul class="spec-list">
+<li>ドローン、地上・水上車両、ロボットアーム、脚型ロボット、スウォーム</li>
+<li>ARM、x86、Snapdragon、PX4 / ArduPilotハードウェア</li>
+<li>ROS2とMAVLinkにネイティブ対応</li>
+</ul>
+</div>
+<div class="tile">
+<h3>AIプランニングと自己学習</h3>
+<ul class="spec-list">
+<li>経路計画と障害物回避のためのAIミッションプランナー</li>
+<li>オンラインでの自己調整PIDと適応モデル</li>
+<li>飛行 → 学習 → 改良モデルをフリート全体に展開</li>
+</ul>
+</div>
+<div class="tile">
+<h3>モジュール式・スケーラブル</h3>
+<ul class="spec-list">
+<li>制御、AI、安全、通信の各モジュールが独立</li>
+<li>LiDAR、レーダー、SLAM、アーム、カスタムペイロードを接続可能</li>
+<li>単機、スウォーム、エッジクラスター、クラウドに対応</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-alt">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">OMACアーキテクチャ</p>
+<h2>エッジハードウェア上のリアルタイム制御のために設計された5層構造</h2>
+</div>
+<figure aria-label="ハードウェア抽象化から通信までのOMAC 5層アーキテクチャ" class="tx tx-stack"><p class="tx-kicker">OMAC · エッジランタイム</p><div class="tx-layers"><div class="tx-layer" style="--i:0"><em>L5</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0M8 12a4 4 0 0 1 8 0"></path><circle cx="12" cy="12" r="1.5"></circle><path d="M12 13.5V21"></path></svg></span><div><b>通信</b><span>MAVLink · テレメトリー · ロギング</span></div></div><div class="tx-layer" style="--i:1"><em>L4</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3V4zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3V4z"></path></svg></span><div><b>AI統合</b><span>推論 · 適応チューニング · 異常検知</span></div></div><div class="tx-layer" style="--i:2"><em>L3</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"></path></svg></span><div><b>ミッション管理</b><span>モード · 安全 · ジオフェンス</span></div></div><div class="tx-layer" style="--i:3"><em>L2</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M2 12h4l2-5 4 10 2-5h8"></path></svg></span><div><b>コア制御</b><span>EKF · カスケードPID · センサーフュージョン</span></div></div><div class="tx-layer" style="--i:4"><em>L1</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><rect height="12" rx="2" width="12" x="6" y="6"></rect><path d="M9.5 9.5h5v5h-5zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path></svg></span><div><b>ハードウェア抽象化</b><span>多様なプラットフォームに単一のインターフェース</span></div></div></div></figure>
+<div class="stats">
+<div class="stat"><strong>800 Hz</strong><span>姿勢制御</span></div>
+<div class="stat"><strong>200 Hz</strong><span>IMU更新</span></div>
+<div class="stat"><strong>24</strong><span>EKF状態量</span></div>
+<div class="stat"><strong>12</strong><span>自律モード</span></div>
+<div class="stat"><strong>&lt;256 MB</strong><span>RAM使用量</span></div>
+<div class="stat"><strong>C++17</strong><span>言語</span></div>
+</div>
+<p class="note">位置制御は50 Hzで動作します。</p>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">クローズドループ・ランタイム</p>
+<h2>状況が変わってもミッションを継続</h2>
+</div>
+<figure aria-label="クローズドループ・ランタイム：ミッションを軸に取り込み、スケジュール、指令、監視、再計画を実行" class="tx tx-loop"><p class="tx-kicker">ミッション · クローズドループ</p><div class="tx-chain"><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M3 11 21 3l-8 18-2-8-8-2z"></path></svg></span><div><b>取り込み</b><span>目標 → タスクグラフ</span></div></div><i class="tx-arrow"></i><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span><div><b>スケジュール</b><span>リソースと制約</span></div></div><i class="tx-arrow"></i><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"></circle><circle cx="18" cy="6" r="2.5"></circle><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"></path></svg></span><div><b>指令</b><span>コマンド + 応答確認</span></div></div><i class="tx-arrow"></i><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><div><b>監視</b><span>テレメトリーと稼働状態</span></div></div><i class="tx-arrow"></i><div class="tx-node tx-core"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"></path></svg></span><div><b>再計画</b><span>再起動なしで新計画</span></div></div></div><div class="tx-return"><span>再計画</span></div><div class="tx-chips"><em>再計画のトリガー</em><span>リンク切断</span><span>バッテリー低下</span><span>センサー性能低下</span><span>タスク失敗</span><span>タイムアウト</span></div></figure>
+<p class="note">再計画のトリガー：リンク切断、バッテリー低下、センサー性能低下、タスク失敗、タイムアウト。</p>
+<div class="section-heading" style="margin-top: 70px;">
+<p class="eyebrow">AI統合</p>
+<h2>あらゆるAIモデルを接続し、OMACが安全な実行を担保</h2>
+</div>
+<figure aria-label="認識からVLM、VLA、OMACスケジューラーを経てハードウェアに至るAI統合パイプラインと学習ループ" class="tx tx-ai"><p class="tx-kicker">あらゆるAIモデル · 安全な実行</p><div class="tx-chain"><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><div><b>認識</b><span>センサー · テレメトリー</span></div></div><i class="tx-arrow"></i><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3V4zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3V4z"></path></svg></span><div><b>VLM</b><span>目標 → タスク + 制約</span></div></div><i class="tx-arrow"></i><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"></path></svg></span><div><b>VLA</b><span>実行可能なアクション</span></div></div><i class="tx-arrow"></i><div class="tx-node tx-core"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6L12 3z"></path><path d="m8.8 12.2 2.2 2.2 4.2-4.4"></path></svg></span><div><b>OMACスケジューラー</b><span>リソース · 安全 · 優先度</span></div></div><i class="tx-arrow"></i><div class="tx-node"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2.5"></circle><circle cx="19" cy="5" r="2.5"></circle><circle cx="5" cy="19" r="2.5"></circle><circle cx="19" cy="19" r="2.5"></circle><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"></path><rect height="5" rx="1.2" width="5" x="9.5" y="9.5"></rect></svg></span><div><b>ハードウェア</b><span>物理的な実行</span></div></div></div><div class="tx-learn"><span>飛行</span><i></i><span>学習</span><i></i><span>改良</span><i></i><span>再展開</span></div><p class="tx-cap">すべてのミッションでテレメトリー、センサーストリーム、結果を記録し、オフライン学習とシミュレーションに活用</p></figure>
+<p class="note">学習ループ：すべてのミッションでテレメトリー、センサーストリーム、結果を記録し、オフライン学習とシミュレーション再生に活用します。飛行 → 学習 → 改良 → 再展開。</p>
+</div>
+</section>
+<!-- DDOP -->
+<section class="section section-alt" id="ddop">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">DDOP · バックエンド運用・データ管理</p>
+<h2>ミッション、フリートデータ、そしてすべての可否判定</h2>
+</div>
+<ol class="steps">
+<li><strong>ミッション作成</strong>操縦者、機体、圃場、高度</li>
+<li><strong>機体の確認</strong>FAA登録、Remote ID、保険</li>
+<li><strong>制約条件の照合</strong>空域、地上ルール、高度</li>
+<li><strong>許可の確認</strong>承認、地上アクセス</li>
+<li><strong>判定の発行</strong>追跡可能な監査記録付き</li>
+</ol>
+<img alt="DDOP 飛行運用概要ダッシュボード" class="wide-img" loading="lazy" src="/images/2026/ddop-dashboard.webp" style="margin-top: 36px;"/>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">北米のコンプライアンス</p>
+<h2>機体が動く前に、すべてのルール層をチェック</h2>
+</div>
+<figure aria-label="DDOPは6つのルール層をチェックし、ひとつの判定を返します：飛行可、承認が必要、地上許可が必要、特例承認が必要、または禁止" class="tx tx-rules"><div class="tx-cols"><div class="tx-rlist"><div class="tx-rule"><em>1</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"></path></svg></span><b>米国連邦 · FAA</b></div><div class="tx-rule"><em>2</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"></path></svg></span><b>カナダ連邦 · Transport Canada</b></div><div class="tx-rule"><em>3</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2.5"></circle><circle cx="19" cy="5" r="2.5"></circle><circle cx="5" cy="19" r="2.5"></circle><circle cx="19" cy="19" r="2.5"></circle><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"></path><rect height="5" rx="1.2" width="5" x="9.5" y="9.5"></rect></svg></span><b>機体 · 登録、Remote ID</b></div><div class="tx-rule"><em>4</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 8h8v13M8 7v.01M8 11v.01M8 15v.01M16 12v.01M16 16v.01M2 21h20"></path></svg></span><b>州・地方自治体</b></div><div class="tx-rule"><em>5</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9H3zM9 20v-6h6v6"></path></svg></span><b>私有地</b></div><div class="tx-rule"><em>6</em><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></span><b>企業ポリシー</b></div></div><div class="tx-engine"><p class="tx-kicker">DDOP ルールエンジン</p><div class="tx-erow"><i class="tx-arrow"></i><div class="tx-node tx-core tx-big"><span aria-hidden="true" class="tx-ic"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6L12 3z"></path><path d="m8.8 12.2 2.2 2.2 4.2-4.4"></path></svg></span><div><b>判定</b><span>ひとつの回答、理由を記録</span></div></div><i class="tx-arrow"></i></div></div><div class="tx-outs"><span class="tx-out tx-ok">飛行可</span><span class="tx-out tx-warn">承認が必要</span><span class="tx-out tx-warn">地上許可が必要</span><span class="tx-out tx-warn">特例承認が必要</span><span class="tx-out tx-stop">禁止</span></div></div></figure>
+<div class="table-wrap">
+<table class="spec-table">
+<thead><tr><th>ルール層</th><th>DDOPのチェック内容</th></tr></thead>
+<tbody>
+<tr><td>米国連邦（FAA）</td><td>Part 107の高度制限、UAS施設マップ、承認、特例承認</td></tr>
+<tr><td>カナダ連邦（Transport Canada）</td><td>登録、操縦者証明、安全宣言（25～150 kgを含む）、NAV CANADAの空域承認</td></tr>
+<tr><td>機体</td><td>登録、Remote ID、保険、運用状態</td></tr>
+<tr><td>州・地方自治体</td><td>有効な規制と時間帯</td></tr>
+<tr><td>私有地</td><td>地上運用の許可</td></tr>
+<tr><td>企業ポリシー</td><td>運航者のルール、メンテナンス、記録</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">ひとつの回答：飛行可、承認が必要、地上許可が必要、特例承認が必要、または禁止。判定理由を記録します。</p>
+</div>
+</section>
+<!-- Full stack -->
+<section class="section section-alt">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">実機で実証済み</p>
+<h2>OMACは、Dromniがすでに製造している大型機で稼働しています</h2>
+</div>
+<div class="cards cards-2">
+<article class="card">
+<img alt="山の尾根を越えて貨物を運ぶDromniの大型ドローン" loading="lazy" src="/images/2026/mountain-lift.webp"/>
+<div class="card-content">
+<p class="eyebrow">DR800 UAV</p>
+<h2>重量物輸送</h2>
+<p>最大ペイロード300 kg、最大総推力1.5 t、14.4 kWhの400 Vプラットフォーム、標高3,000 mの高原で稼働。建設、山岳地、救助に対応。</p>
+<a class="button" href="/ja/platforms/#heavy-lift">プラットフォームを見る</a>
+</div>
+</article>
+<article class="card">
+<img alt="DU1350 自律走行地上車両" loading="lazy" src="/images/2026/du1350.webp?v=5"/>
+<div class="card-content">
+<p class="eyebrow">DU1350 UGV</p>
+<h2>自律走行による地上作業</h2>
+<p>6×6全輪駆動、GNSSなしでのcmレベル自己位置推定、AIステレオ障害物検知。果樹園、温室、建設、物流に対応。</p>
+<a class="button" href="/ja/platforms/#ground">プラットフォームを見る</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">Dromniが選ばれる理由</p>
+<h2>自律制御は機体側で。管理とコンプライアンスはバックオフィスで。</h2>
+</div>
+<div class="tiles">
+<div class="tile">
+<h3>オープンでインテリジェント</h3>
+<p>ネイティブなAIプランニングと自己改善型の適応制御に加え、オープンなROS2・MAVLink統合と、メーカー向けのホワイトラベルライセンスを提供します。</p>
+</div>
+<div class="tile">
+<h3>フルスタック</h3>
+<p>自社製の大型ハードウェア、機体側のOMAC、バックオフィスのDDOP、そしてすべての飛行前に動作するコンプライアンスエンジン。</p>
+</div>
+<div class="tile">
+<h3>データループ</h3>
+<p>Dromniの機体で実施されるすべてのミッションがモデルを改善し、機体が離脱した際にはフリートレベルの復旧機能がタスクを引き継ぎます。</p>
+</div>
+<div class="tile">
+<h3>知的財産の保護</h3>
+<p>OMACとDDOPを対象とする特許ポートフォリオに加え、OMAC 1.0ソフトウェアの著作権を米国著作権局に登録済みです。</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-alt">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow">ロードマップ</p>
+<h2>実用的な基盤から、AIネイティブな自律制御へ</h2>
+</div>
+<div class="tiles">
+<div class="tile">
+<span class="badge">2025 · 基盤</span>
+<p><strong>OMAC 1.0：</strong> マルチビークル、AIフレームワーク、MAVLink、安全機能、ジオフェンス。</p>
+<p><strong>DDOP 1.1：</strong> ロール管理、コンプライアンスエンジン、監査記録。</p>
+</div>
+<div class="tile">
+<span class="badge">2026～2027 · AI統合</span>
+<p><strong>OMAC 2.0：</strong> スウォーム、ビジョン、5G/LTE、3D回避、自動充電。</p>
+<p><strong>AWS上のDDOP：</strong> FAAのリアルタイムデータ、PostGISマップ、ドキュメント管理。</p>
+</div>
+<div class="tile">
+<span class="badge">2028以降 · AIネイティブ</span>
+<p>自然言語からのミッション生成、視覚・言語・行動（VLA）モデルによる実行、スウォームインテリジェンス。</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section cta-band">
+<div class="container">
+<div class="section-heading centered">
+<p class="eyebrow">チームに相談する</p>
+<h2>OMACとDDOPで構築</h2>
+<p>ライセンス、自社機体との統合、フリートのパイロットプログラムなど、ご要望をお聞かせください。</p>
+</div>
+<div class="cta-actions">
+<a class="button" href="/ja/contact/?topic=tech">見積もりを依頼</a>
+<a class="button button-ghost" href="tel:+19179335655">電話 (917) 933-5655</a>
+</div>
+</div>
+</section>
+</main>
+<div data-site-footer="" id="contact"></div>
+</body>
+</html>

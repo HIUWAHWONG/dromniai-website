@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>お問い合わせ | Dromni</title>
+<meta content="お見積もり、デモのご予約、パートナーシップに関するご相談は、Dromniチームまでお問い合わせください。" name="description"/>
+<link href="https://dromniai.com/ja/contact/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Dromni" property="og:site_name"/>
+<meta content="お問い合わせ | Dromni" property="og:title"/>
+<meta content="お見積もり、デモのご予約、パートナーシップに関するご相談は、Dromniチームまでお問い合わせください。" property="og:description"/>
+<meta content="https://dromniai.com/ja/contact/" property="og:url"/>
+<meta content="https://dromniai.com/images/og/contact.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="ja_JP" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/site.css?v=20261204-5" rel="stylesheet"/>
+<script defer="" src="/site.js?v=20261204-4"></script>
+
+<link rel="alternate" hreflang="en" href="https://dromniai.com/contact/"><link rel="alternate" hreflang="es" href="https://dromniai.com/es/contact/"><link rel="alternate" hreflang="pt" href="https://dromniai.com/pt/contact/"><link rel="alternate" hreflang="ru" href="https://dromniai.com/ru/contact/"><link rel="alternate" hreflang="ja" href="https://dromniai.com/ja/contact/"><link rel="alternate" hreflang="id" href="https://dromniai.com/id/contact/"><link rel="alternate" hreflang="zh-Hant" href="https://dromniai.com/zh-hant/contact/"><link rel="alternate" hreflang="x-default" href="https://dromniai.com/contact/">
+</head>
+<body data-page="contact">
+<div data-site-header=""></div>
+<main id="main-content">
+<header class="page-hero">
+<div class="container">
+<p class="eyebrow">お問い合わせ</p>
+<h1>ミッションについてご相談ください</h1>
+<p>運搬、散布、到達したい対象についてお聞かせください。1営業日以内にエンジニアがご返信します。</p>
+</div>
+</header>
+<section class="section">
+<div class="container contact-grid">
+<form class="contact-form" id="inquiry" novalidate="">
+<div class="cf-row">
+<label><span>お名前</span><input autocomplete="name" name="name" required=""/></label>
+<label><span>会社情報</span><input autocomplete="organization" name="company"/></label>
+</div>
+<div class="cf-row">
+<label><span>メールアドレス</span><input autocomplete="email" name="email" required="" type="email"/></label>
+<label><span>電話番号</span><input autocomplete="tel" name="phone" type="tel"/></label>
+</div>
+<div class="cf-row">
+<label><span>お問い合わせ内容</span>
+<select name="topic">
+<option value="quote">お見積もり</option>
+<option value="demo">デモ</option>
+<option value="partner">パートナーシップ・販売代理</option>
+<option value="tech">OMAC / DDOP テクノロジー</option>
+<option value="mfg">製造センターの最新情報</option>
+<option value="other">その他</option>
+</select>
+</label>
+<label><span>プラットフォーム</span>
+<select name="platform">
+<option value="">未定</option>
+<option>DR800</option><option>DR450</option><option>DR240</option><option>DR 400</option><option>DRF400</option><option>DU450</option><option>DU1350</option>
+</select>
+</label>
+</div>
+<label><span>国または地域</span><input autocomplete="country-name" name="country"/></label>
+<label><span>メッセージ</span><textarea name="message" placeholder="現場、ペイロード、距離、地形、スケジュール" required="" rows="6"></textarea></label>
+<input aria-hidden="true" autocomplete="off" class="cf-hp" name="_honey" tabindex="-1" type="text"/>
+<div class="cf-actions">
+<button class="button" type="submit">送信する</button>
+<p class="cf-note">送信により、以下に同意したものとみなされます： <a href="/ja/privacy/">プライバシーポリシー</a>.</p>
+</div>
+<p aria-live="polite" class="cf-status" role="status"></p>
+</form>
+<aside class="contact-side">
+<div class="tile">
+<h3>営業・パートナーシップ</h3>
+<p><strong>William Hou</strong><br/><a href="tel:+19179335655">(917) 933-5655</a><br/><a href="mailto:william@dromniai.com">william@dromniai.com</a></p>
+</div>
+<div class="tile">
+<h3>本社</h3>
+<p>将来の本社および製造センター<br/>米国ニュージャージー州</p>
+</div>
+<div class="tile">
+<h3>返信までの目安</h3>
+<p>月曜日から金曜日の1営業日以内にご返信します。</p>
+</div>
+</aside>
+</div>
+</section>
+</main>
+<div data-site-footer="" id="contact"></div>
+<script>
+    (function () {
+        var f = document.getElementById("inquiry"); if (!f) return;
+        var es = document.documentElement.lang === "es";
+        var msg = es ? {ok: "¡Gracias! Recibimos su mensaje y le responderemos en un día hábil.", err: "No se pudo enviar. Escríbanos a william@dromniai.com.", req: "Complete su nombre, correo y mensaje.", sending: "Enviando…"}
+                     : {ok: "Thank you! We received your message and will reply within one business day.", err: "Sending failed. Please email william@dromniai.com.", req: "Please fill in your name, email, and message.", sending: "Sending…"};
+        var q = new URLSearchParams(location.search);
+        if (q.get("topic")) f.topic.value = q.get("topic");
+        if (q.get("platform")) f.platform.value = q.get("platform");
+        f.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var st = f.querySelector(".cf-status"), btn = f.querySelector("button");
+            if (!f.name.value.trim() || !f.email.checkValidity() || !f.email.value || !f.message.value.trim()) { st.textContent = msg.req; st.className = "cf-status err"; return; }
+            if (f._honey.value) return;
+            var data = Object.fromEntries(new FormData(f).entries());
+            data._subject = "Website inquiry: " + f.topic.options[f.topic.selectedIndex].text + (data.platform ? " · " + data.platform : "");
+            data._template = "table"; data._captcha = "false"; data.page = location.href;
+            btn.disabled = true; st.textContent = msg.sending; st.className = "cf-status";
+            fetch("https://formsubmit.co/ajax/william@dromniai.com", {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(data)})
+                .then(function (r) { return r.json(); })
+                .then(function (j) { if (String(j.success) === "true") { f.reset(); st.textContent = msg.ok; st.className = "cf-status ok"; } else throw 0; })
+                .catch(function () { st.textContent = msg.err; st.className = "cf-status err"; })
+                .finally(function () { btn.disabled = false; });
+        });
+    })();
+    </script>
+</body>
+</html>
