@@ -4,7 +4,7 @@ import json,re,os,sys
 from bs4 import BeautifulSoup, Comment
 H=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(H)
 LANGS=json.load(open(os.path.join(H,'langs.json')))
-PAGES=['index.html','about-the-company/index.html','platforms/index.html','drf400/index.html','du450/index.html','technology/index.html','markets/index.html','manufacturing/index.html','our-team/index.html','privacy/index.html','dr400/index.html','contact/index.html','news/index.html']
+PAGES=['index.html','about-the-company/index.html','platforms/index.html','drf400/index.html','du450/index.html','technology/index.html','markets/index.html','manufacturing/index.html','our-team/index.html','privacy/index.html','dr400/index.html','contact/index.html','news/index.html','dr800/index.html','dr450/index.html','dr240/index.html','du1350/index.html']
 SKIP=('/images','/site.','/bundles','/g/','/api.php','/mail','/webmail','/webcard','/downloads/')
 SVGCASE=['viewBox','linearGradient','radialGradient','gradientUnits','patternUnits','markerWidth','markerHeight','refX','refY','stdDeviation','feGaussianBlur','feMerge','feMergeNode','preserveAspectRatio','clipPath','textLength','gradientTransform','markerUnits','foreignObject','startOffset','textPath']
 def norm(t): return re.sub(r'\s+',' ',t).strip()

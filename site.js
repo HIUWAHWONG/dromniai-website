@@ -29,14 +29,14 @@ if (headerTarget) {
     const path = basePath;
     const menu = [
         { label: L("Home"), href: P + "/", match: ["/"] },
-        { label: L("Products"), href: P + "/platforms/", match: ["/platforms/", "/drf400/", "/du450/", "/dr400/"], wide: true, items: [
+        { label: L("Products"), href: P + "/platforms/", match: ["/platforms/", "/dr800/", "/dr450/", "/dr400/", "/drf400/", "/dr240/", "/du1350/", "/du450/"], wide: true, items: [
             [L("All platforms"), "", "/platforms/", "all"],
-            ["DR800", L("Heavy-lift UAV"), "/platforms/#dr800", "dr800"],
-            ["DR450", L("Transport UAV"), "/platforms/#dr450", "dr450"],
+            ["DR800", L("Heavy-lift UAV"), "/dr800/", "dr800"],
+            ["DR450", L("Transport UAV"), "/dr450/", "dr450"],
             ["DR 400", L("Multi-function UAV"), "/dr400/", "dr400"],
             ["DRF400", L("Firefighting UAV"), "/drf400/", "drf400"],
-            ["DR240", L("Agricultural UAV"), "/platforms/#dr240", "dr240"],
-            ["DU1350", L("Autonomous UGV"), "/platforms/#du1350", "du1350"],
+            ["DR240", L("Agricultural UAV"), "/dr240/", "dr240"],
+            ["DU1350", L("Autonomous UGV"), "/du1350/", "du1350"],
             ["DU450", L("Spraying UGV"), "/du450/", "du450"],
         ]},
         { label: L("Technology"), href: P + "/technology/", match: ["/technology/", "/manufacturing/"], items: [
@@ -218,3 +218,15 @@ document.querySelectorAll(".region[data-r]").forEach((card) => {
     card.addEventListener("mouseenter", () => paths.forEach((p) => p.classList.add("lit")));
     card.addEventListener("mouseleave", () => paths.forEach((p) => p.classList.remove("lit")));
 });
+
+const prodBar = document.querySelector("[data-prod-bar]");
+if (prodBar) {
+    const hero = document.querySelector(".prod-hero");
+    const cta = document.querySelector(".cta-band");
+    const upd = () => {
+        const past = hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY > 600;
+        const atEnd = cta ? cta.getBoundingClientRect().top < window.innerHeight : false;
+        prodBar.classList.toggle("show", past && !atEnd);
+    };
+    window.addEventListener("scroll", upd, { passive: true }); upd();
+}

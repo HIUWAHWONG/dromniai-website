@@ -18,7 +18,7 @@ def table_html(tbl,lang):
         tag='th' if tr.find_parent('thead') else 'td'
         rows+='<tr>'+''.join(f'<{tag}>{t(c.get_text(" ",strip=True),lang)}</{tag}>' for c in cells)+'</tr>'
     return f'<table>{rows}</table>'
-EXTRA={'dr450':[('platforms/index.html','#dr450-versions table')],'drf400':[('drf400/index.html','table')],'du450':[('du450/index.html','table')]}
+EXTRA={k:[(f'{k}/index.html','.spec-table')] for k in ['dr800','dr450','dr400','drf400','dr240','du1350','du450']}
 L={'en':{'key':'Key specifications','best':'Best for','detail':'Technical data','contact':'Contact','note':'Specifications are subject to change without notice. Actual performance varies with payload, altitude, temperature and weather.','sheet':'Product spec sheet'},
    'pt':{'key':'Especificações principais','best':'Ideal para','detail':'Dados técnicos','contact':'Contato','note':'As especificações podem mudar sem aviso prévio. O desempenho real varia conforme carga, altitude, temperatura e clima.','sheet':'Ficha técnica'},
    'ru':{'key':'Основные характеристики','best':'Применение','detail':'Технические данные','contact':'Контакты','note':'Характеристики могут быть изменены без уведомления. Фактические показатели зависят от нагрузки, высоты, температуры и погоды.','sheet':'Технический паспорт'},
@@ -30,13 +30,13 @@ CSS='''@page{size:Letter;margin:36px 0}@page:first{margin:0 0 36px 0}*{box-sizin
 .top{background:linear-gradient(120deg,#07162a,#0d2a4d 60%,#123a68);color:#fff;padding:34px 44px 26px;position:relative}
 .top img.logo{height:34px}.top .sheet{position:absolute;right:44px;top:42px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#7be8ff}
 .top .eb{margin:26px 0 4px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7be8ff}.top h1{margin:0;font-size:44px;letter-spacing:-.01em;font-family:"Space Grotesk","Inter",sans-serif}
-.hero{height:300px;background-size:cover;background-position:center}
+.hero{height:250px;background-size:cover;background-position:center}
 .body{padding:26px 44px 0}.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#1d6fb8;margin:0 0 10px;font-family:"Space Grotesk","Inter",sans-serif}
 ul{margin:0;padding:0;list-style:none}li{padding:7px 0 7px 18px;border-bottom:1px solid #e3ebf3;font-size:13.5px;position:relative}li:before{content:"";position:absolute;left:0;top:13px;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#7be8ff,#4d7cff)}
 .best{font-size:13.5px;line-height:1.55;color:#33475e}.best b{color:#0d1b2e}
 table{width:100%;border-collapse:collapse;font-size:11.5px;margin:0 0 14px}th{background:#0d2a4d;color:#fff;text-align:left;padding:6px 8px;font-weight:600}td{padding:5px 8px;border-bottom:1px solid #e3ebf3;vertical-align:top}tr:nth-child(even) td{background:#f5f8fb}tr{break-inside:avoid}table{break-inside:auto}h2{break-after:avoid}
-.detail{margin-top:22px}.foot{margin-top:22px;padding:14px 44px;border-top:1px solid #e3ebf3;font-size:10.5px;color:#5b6f86;display:flex;justify-content:space-between;gap:20px;background:#fff}
+.detail{margin-top:22px}.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tgrid table{font-size:10.5px}.foot{margin-top:22px;padding:14px 44px;border-top:1px solid #e3ebf3;font-size:10.5px;color:#5b6f86;display:flex;justify-content:space-between;gap:20px;background:#fff}
 .foot b{color:#0d1b2e}'''
 def build(pid,lang):
     a=plat.select_one(f'article#{pid}'); name=a.h2.get_text(strip=True); eb=a.select_one('.eyebrow').get_text(strip=True)
@@ -48,7 +48,8 @@ def build(pid,lang):
     tables=''
     for f,sel in EXTRA.get(pid,[]):
         s=BeautifulSoup(open(os.path.join(R,f)).read(),'html.parser')
-        tables+=''.join(table_html(x,lang) for x in s.select(sel))
+        ts=[table_html(x,lang) for x in s.select(sel)]
+        tables+=('<div class="tgrid">'+''.join(ts)+'</div>') if len(ts)==2 else ''.join(ts)
     html=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 <div class="top"><img class="logo" src="{b64('/images/2026/dromni-logo-white.png')}"><div class="sheet">{l['sheet']}</div><p class="eb">{t(eb,lang)}</p><h1>{name}</h1></div>
 <div class="hero" style="background-image:url('{b64(img)}')"></div>
