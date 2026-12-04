@@ -13,7 +13,7 @@ def tr(t):
         lead=t[:len(t)-len(t.lstrip())]; trail=t[len(t.rstrip()):]
         return lead+TR[k]+trail, True
     return t, False
-pages=['index.html','about-the-company/index.html','platforms/index.html','drf400/index.html','du450/index.html','technology/index.html','markets/index.html','manufacturing/index.html','our-team/index.html','privacy/index.html','dr400/index.html','drf180/index.html']
+pages=['index.html','about-the-company/index.html','platforms/index.html','drf400/index.html','du450/index.html','technology/index.html','markets/index.html','manufacturing/index.html','our-team/index.html','privacy/index.html','dr400/index.html']
 missing={}
 for p in pages:
     src=open(os.path.join(ROOT,p)).read()
