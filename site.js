@@ -17,24 +17,51 @@ const LEGAL_EN = "Dromni, the Dromni logo and product names are trademarks of Dr
 
 const headerTarget = document.querySelector("[data-site-header]");
 if (headerTarget) {
-    const links = [
-        ["home", P + "/", T("Home", "Inicio")],
-        ["about", P + "/about-the-company/", T("About", "Empresa")],
-        ["platforms", P + "/platforms/", T("Platforms", "Plataformas")],
-        ["technology", P + "/technology/", T("Technology", "Tecnología")],
-        ["markets", P + "/markets/", T("Markets", "Mercados")],
-        ["manufacturing", P + "/manufacturing/", T("Manufacturing", "Fabricación")],
-        ["team", P + "/our-team/", T("Our Team", "Equipo")],
-        ["news", P + "/news/", T("News", "Noticias")],
-        ["contact", P + "/contact/", T("Contact", "Contacto")],
+    const NL = {
+        es: {Products:"Productos","All platforms":"Todas las plataformas",Technology:"Tecnología","OMAC & DDOP":"OMAC y DDOP","Manufacturing Center":"Centro de Fabricación",Company:"Empresa",About:"Sobre Dromni","Our Team":"Nuestro equipo",Markets:"Mercados",News:"Noticias",Contact:"Contacto",Home:"Inicio","Heavy-lift UAV":"UAV de carga pesada","Transport UAV":"UAV de transporte","Agricultural UAV":"UAV agrícola","Firefighting UAV":"UAV contra incendios","Multi-function UAV":"UAV multifunción","Spraying UGV":"UGV de pulverización","Autonomous UGV":"UGV autónomo","Software and autonomy":"Software y autonomía","New Jersey factory":"Fábrica en Nueva Jersey","Who we are":"Quiénes somos","Leadership and people":"Liderazgo y equipo","Where we operate":"Dónde operamos","Company updates":"Novedades"},
+        pt: {Products:"Produtos","All platforms":"Todas as plataformas",Technology:"Tecnologia","OMAC & DDOP":"OMAC e DDOP","Manufacturing Center":"Centro de Fabricação",Company:"Empresa",About:"Sobre a Dromni","Our Team":"Nossa equipe",Markets:"Mercados",News:"Notícias",Contact:"Contato",Home:"Início","Heavy-lift UAV":"UAV de carga pesada","Transport UAV":"UAV de transporte","Agricultural UAV":"UAV agrícola","Firefighting UAV":"UAV de combate a incêndio","Multi-function UAV":"UAV multifunção","Spraying UGV":"UGV de pulverização","Autonomous UGV":"UGV autônomo","Software and autonomy":"Software e autonomia","New Jersey factory":"Fábrica em Nova Jersey","Who we are":"Quem somos","Leadership and people":"Liderança e equipe","Where we operate":"Onde atuamos","Company updates":"Novidades"},
+        ru: {Products:"Продукты","All platforms":"Все платформы",Technology:"Технологии","OMAC & DDOP":"OMAC и DDOP","Manufacturing Center":"Производственный центр",Company:"Компания",About:"О Dromni","Our Team":"Команда",Markets:"Рынки",News:"Новости",Contact:"Контакты",Home:"Главная","Heavy-lift UAV":"Тяжёлый БПЛА","Transport UAV":"Транспортный БПЛА","Agricultural UAV":"Сельскохозяйственный БПЛА","Firefighting UAV":"Пожарный БПЛА","Multi-function UAV":"Многофункциональный БПЛА","Spraying UGV":"Опрыскивающий робот","Autonomous UGV":"Автономный наземный робот","Software and autonomy":"ПО и автономность","New Jersey factory":"Завод в Нью-Джерси","Who we are":"Кто мы","Leadership and people":"Руководство и команда","Where we operate":"Где мы работаем","Company updates":"Новости компании"},
+        ja: {Products:"製品","All platforms":"すべての製品",Technology:"テクノロジー","OMAC & DDOP":"OMAC と DDOP","Manufacturing Center":"製造センター",Company:"会社情報",About:"Dromni について","Our Team":"チーム",Markets:"市場",News:"ニュース",Contact:"お問い合わせ",Home:"ホーム","Heavy-lift UAV":"大型UAV","Transport UAV":"輸送UAV","Agricultural UAV":"農業UAV","Firefighting UAV":"消防UAV","Multi-function UAV":"多機能UAV","Spraying UGV":"散布UGV","Autonomous UGV":"自律走行UGV","Software and autonomy":"ソフトウェアと自律制御","New Jersey factory":"ニュージャージー工場","Who we are":"私たちについて","Leadership and people":"経営陣とメンバー","Where we operate":"展開地域","Company updates":"お知らせ"},
+        id: {Products:"Produk","All platforms":"Semua platform",Technology:"Teknologi","OMAC & DDOP":"OMAC & DDOP","Manufacturing Center":"Pusat Manufaktur",Company:"Perusahaan",About:"Tentang Dromni","Our Team":"Tim kami",Markets:"Pasar",News:"Berita",Contact:"Kontak",Home:"Beranda","Heavy-lift UAV":"UAV angkut berat","Transport UAV":"UAV transportasi","Agricultural UAV":"UAV pertanian","Firefighting UAV":"UAV pemadam kebakaran","Multi-function UAV":"UAV multifungsi","Spraying UGV":"UGV penyemprot","Autonomous UGV":"UGV otonom","Software and autonomy":"Perangkat lunak dan otonomi","New Jersey factory":"Pabrik New Jersey","Who we are":"Siapa kami","Leadership and people":"Pimpinan dan tim","Where we operate":"Wilayah operasi","Company updates":"Kabar perusahaan"},
+        "zh-hant": {Products:"產品",'All platforms':"所有產品平台",Technology:"技術","OMAC & DDOP":"OMAC 與 DDOP","Manufacturing Center":"製造中心",Company:"公司",About:"關於 Dromni","Our Team":"團隊",Markets:"市場",News:"新聞",Contact:"聯絡我們",Home:"首頁","Heavy-lift UAV":"重載無人機","Transport UAV":"運輸無人機","Agricultural UAV":"農業無人機","Firefighting UAV":"消防無人機","Multi-function UAV":"多功能無人機","Spraying UGV":"噴灑無人車","Autonomous UGV":"自主無人車","Software and autonomy":"軟體與自主系統","New Jersey factory":"紐澤西工廠","Who we are":"認識我們","Leadership and people":"領導團隊","Where we operate":"營運地區","Company updates":"公司動態"}
+    };
+    const L = (k) => (LANG === "en" ? k : ((NL[LANG] || {})[k] || k));
+    const path = basePath;
+    const menu = [
+        { label: L("Home"), href: P + "/", match: ["/"] },
+        { label: L("Products"), href: P + "/platforms/", match: ["/platforms/", "/drf400/", "/du450/", "/dr400/"], wide: true, items: [
+            [L("All platforms"), "", "/platforms/", "all"],
+            ["DR800", L("Heavy-lift UAV"), "/platforms/#dr800", "dr800"],
+            ["DR450", L("Transport UAV"), "/platforms/#dr450", "dr450"],
+            ["DR240", L("Agricultural UAV"), "/platforms/#dr240", "dr240"],
+            ["DRF400", L("Firefighting UAV"), "/drf400/", "drf400"],
+            ["DR 400", L("Multi-function UAV"), "/dr400/", "dr400"],
+            ["DU450", L("Spraying UGV"), "/du450/", "du450"],
+            ["DU1350", L("Autonomous UGV"), "/platforms/#du1350", "du1350"],
+        ]},
+        { label: L("Technology"), href: P + "/technology/", match: ["/technology/", "/manufacturing/"], items: [
+            [L("OMAC & DDOP"), L("Software and autonomy"), "/technology/"],
+            [L("Manufacturing Center"), L("New Jersey factory"), "/manufacturing/"],
+        ]},
+        { label: L("Company"), href: P + "/about-the-company/", match: ["/about-the-company/", "/our-team/", "/markets/", "/news/"], items: [
+            [L("About"), L("Who we are"), "/about-the-company/"],
+            [L("Our Team"), L("Leadership and people"), "/our-team/"],
+            [L("Markets"), L("Where we operate"), "/markets/"],
+            [L("News"), L("Company updates"), "/news/"],
+        ]},
     ];
-
-    const navigation = links
-        .map(([key, href, label]) => {
-            const current = key === page ? ' aria-current="page"' : "";
-            return `<li><a class="nav-link" href="${href}"${current}>${label}</a></li>`;
-        })
-        .join("");
+    const chev = '<svg class="nav-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>';
+    const navigation = menu.map((m, i) => {
+        const on = m.match.some(x => x === "/" ? path === "/" : path.startsWith(x));
+        const cur = on ? ' aria-current="page"' : "";
+        if (!m.items) return `<li><a class="nav-link" href="${m.href}"${cur}>${m.label}</a></li>`;
+        const sub = m.items.map(([t, d, h, key]) => {
+            const here = (h.split("#")[0] === path && !h.includes("#")) ? ' aria-current="page"' : "";
+            const thumb = key && key !== "all" ? `<img src="/images/2026/nav/${key}.webp" alt="" loading="lazy">` : (key === "all" ? '<span class="nav-all">⟶</span>' : "");
+            return `<li><a class="sub-link${key === "all" ? " sub-all" : ""}" href="${P}${h}"${here}>${thumb}<span><b>${t}</b>${d ? `<small>${d}</small>` : ""}</span></a></li>`;
+        }).join("");
+        return `<li class="has-sub${m.wide ? " sub-wide" : ""}"><a class="nav-link" href="${m.href}"${cur} aria-haspopup="true" aria-expanded="false">${m.label}${chev}</a><button class="sub-toggle" type="button" aria-label="${m.label}" aria-expanded="false">${chev}</button><div class="sub-panel"><ul>${sub}</ul></div></li>`;
+    }).join("") + `<li class="nav-cta-item"><a class="nav-cta" href="${P}/contact/"${path.startsWith("/contact/") ? ' aria-current="page"' : ""}>${L("Contact")}</a></li>`;
 
     headerTarget.innerHTML = `
         <a class="skip-link" href="#main-content">${T("Skip to main content", "Ir al contenido principal")}</a>
@@ -121,7 +148,17 @@ if (menuToggle && navigation) {
     });
 
     navigation.addEventListener("click", (event) => {
+        const tg = event.target.closest(".sub-toggle");
+        if (tg) { const li = tg.closest(".has-sub"); const o = li.classList.toggle("sub-open"); tg.setAttribute("aria-expanded", String(o)); return; }
         if (event.target.closest("a")) closeMenu();
+    });
+    navigation.querySelectorAll(".has-sub").forEach((li) => {
+        const a = li.querySelector(".nav-link");
+        li.addEventListener("mouseenter", () => a.setAttribute("aria-expanded", "true"));
+        li.addEventListener("mouseleave", () => a.setAttribute("aria-expanded", "false"));
+        li.addEventListener("focusout", (e) => { if (!li.contains(e.relatedTarget)) li.classList.remove("kb-open"); });
+        a.addEventListener("keydown", (e) => { if (e.key === "ArrowDown") { e.preventDefault(); li.classList.add("kb-open"); const f = li.querySelector(".sub-link"); if (f) f.focus(); } });
+        li.addEventListener("keydown", (e) => { if (e.key === "Escape") { li.classList.remove("kb-open"); a.focus(); } });
     });
 
     window.addEventListener("resize", () => {
