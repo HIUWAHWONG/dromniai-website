@@ -42,4 +42,11 @@ ES4={
 829:"DR 400 | Dromni",830:"Conozca la plataforma robótica aérea de carga pesada Dromni DR 400.",831:"Información del producto DR 400",832:"Descripción del producto DR 400",833:"Capacidades del producto DR 400",834:"Detalles de diseño del DR 400",835:"Detalles del sistema DR 400",836:"Funciones operativas del DR 400",837:"Capacidad de misión del DR 400",838:"Detalles de carga útil del DR 400",839:"Especificaciones de la plataforma DR 400",840:"Especificaciones técnicas del DR 400",841:"Contacto e información del producto DR 400",842:"UAV serie DR · Plataforma aérea de carga pesada",843:"Descripción del producto, capacidades y especificaciones técnicas.",
 844:"DRF 180 | Dromni",856:"Plataforma de respuesta a emergencias",858:"Capacidades de respuesta rápida contra incendios, rescate, entrega y monitoreo.",
 859:'Equipo internacional colaborando con sus portátiles',860:'Colegas de distintos países en una reunión de proyecto',861:'Miembros del equipo revisando el trabajo juntos',
+862:'Analítica',
+863:'Cloudflare Web Analytics',
+864:'Este sitio web utiliza Cloudflare Web Analytics para saber cuántas personas lo visitan y qué páginas consultan. No utiliza cookies, no guarda datos en su dispositivo y no le sigue en otros sitios web. Recopila información agregada, como páginas vistas, sitios de referencia, país y tipo de navegador, y no crea perfiles individuales de los visitantes.',
+865:'Utilizamos estas estadísticas únicamente para mejorar el sitio web. No se venden ni se usan con fines publicitarios.',
+866:'Derechos de autor y marcas',
+867:'Todo el contenido de este sitio web, incluidos textos, imágenes, representaciones, diagramas y logotipos, es propiedad de Dromni Intelligence Technology o se utiliza con permiso, y está protegido por las leyes de derechos de autor. No puede copiarse, reproducirse ni distribuirse sin nuestra autorización por escrito.',
+868:'Dromni, el logotipo de Dromni y los nombres de nuestros productos son marcas de Dromni Intelligence Technology. Las representaciones son ilustrativas y las especificaciones de los productos pueden cambiar sin previo aviso.',
 }

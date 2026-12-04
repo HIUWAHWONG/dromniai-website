@@ -70,9 +70,10 @@ if (footerTarget) {
                     </div>
                 </div>
                 <div class="footer-bar">
-                    <span>&copy; <span data-current-year></span> dromniai.com</span>
+                    <span>&copy; <span data-current-year></span> Dromni Intelligence Technology. ${T("All rights reserved.", "Todos los derechos reservados.")}</span>
                     <span class="footer-links"><a href="${P}/privacy/">${T("Privacy Policy", "Política de privacidad")}</a><a href="/mail" target="_blank" rel="noopener">${T("Staff Mail", "Correo del personal")}</a></span>
                 </div>
+                <p class="footer-legal">${T("Dromni, the Dromni logo and product names are trademarks of Dromni Intelligence Technology. Renderings are illustrative; specifications are subject to change without notice.", "Dromni, el logotipo de Dromni y los nombres de productos son marcas de Dromni Intelligence Technology. Las representaciones son ilustrativas; las especificaciones pueden cambiar sin previo aviso.")}</p>
             </div>
         </footer>
     `;

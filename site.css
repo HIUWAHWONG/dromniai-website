@@ -1195,3 +1195,4 @@ body[data-page="manufacturing"] .split:has(.plan-fig) { grid-template-columns: 1
 }
 html[lang="es"] .hx-mission { height: 4.7em; }
 @media (max-width: 640px) { html[lang="es"] .hx-mission { height: 6em; } }
+.footer-legal { margin: 10px 0 0; font-size: 12px; line-height: 1.6; color: rgba(159,195,224,.6); max-width: 900px; }
