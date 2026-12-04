@@ -110,4 +110,8 @@
         <changefreq>yearly</changefreq>
         <priority>0.30</priority>
     </url>
+  <url><loc>https://dromniai.com/contact/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dromniai.com/news/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dromniai.com/es/contact/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://dromniai.com/es/news/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>

@@ -15,3 +15,4 @@ webcard
 
 # Legacy export video exceeds Cloudflare Workers' 25 MiB per-asset limit.
 images/0/23853478
+_i18n

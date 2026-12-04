@@ -15,7 +15,8 @@ if (headerTarget) {
         ["markets", P + "/markets/", T("Markets", "Mercados")],
         ["manufacturing", P + "/manufacturing/", T("Manufacturing", "Fabricación")],
         ["team", P + "/our-team/", T("Our Team", "Equipo")],
-        ["contact", P + "/#contact", T("Contact", "Contacto")],
+        ["news", P + "/news/", T("News", "Noticias")],
+        ["contact", P + "/contact/", T("Contact", "Contacto")],
     ];
 
     const navigation = links

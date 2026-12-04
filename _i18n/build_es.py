@@ -6,6 +6,7 @@ D={}
 for f in ['es1','es2','es3','es4']:
     ns={}; exec(open(os.path.join(os.path.dirname(__file__),f+'.py')).read(),ns); D.update(ns[[k for k in ns if k.startswith('ES')][0]])
 TR={S[i]:v for i,v in D.items()}
+ES_ASSETS={'/images/2026/mfg-cutaway.webp':'/images/2026/mfg-cutaway-es.webp','/images/2026/mfg-cutaway.jpg':'/images/2026/mfg-cutaway-es.jpg'}
 SKIP_PREFIX=('/images','/site.','/bundles','/g/','/api.php','/mail','/webmail','/webcard','/es/','/es')
 def tr(t):
     k=re.sub(r'\s+',' ',t).strip()
@@ -13,7 +14,7 @@ def tr(t):
         lead=t[:len(t)-len(t.lstrip())]; trail=t[len(t.rstrip()):]
         return lead+TR[k]+trail, True
     return t, False
-pages=['index.html','about-the-company/index.html','platforms/index.html','drf400/index.html','du450/index.html','technology/index.html','markets/index.html','manufacturing/index.html','our-team/index.html','privacy/index.html','dr400/index.html']
+pages=['index.html','about-the-company/index.html','platforms/index.html','drf400/index.html','du450/index.html','technology/index.html','markets/index.html','manufacturing/index.html','our-team/index.html','privacy/index.html','dr400/index.html','contact/index.html','news/index.html']
 missing={}
 for p in pages:
     src=open(os.path.join(ROOT,p)).read()
@@ -46,6 +47,7 @@ for p in pages:
         tag=s.new_tag('link',rel='alternate',hreflang=lang,href=href); s.head.append(tag)
     out=os.path.join(ROOT,'es',p); os.makedirs(os.path.dirname(out),exist_ok=True)
     html=str(s)
+    for a,b in ES_ASSETS.items(): html=html.replace(a,b)
     for a in ['viewBox','linearGradient','radialGradient','stopColor','gradientUnits','patternUnits','markerWidth','markerHeight','refX','refY','stdDeviation','feGaussianBlur','feMerge','feMergeNode','preserveAspectRatio','clipPath','textLength','gradientTransform','patternTransform','markerUnits','foreignObject','feOffset','feBlend','feColorMatrix','feFlood','feComposite','startOffset','textPath']:
         html=re.sub(r'(?<=[<\s/])'+a.lower()+r'(?=[\s=>/])',a,html)
     open(out,'w').write(html)

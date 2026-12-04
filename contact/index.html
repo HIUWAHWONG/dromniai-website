@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Dromni</title>
+    <meta name="description" content="Request a quote, book a demo, or ask about partnerships. Contact the Dromni team.">
+    <link rel="canonical" href="https://dromniai.com/contact/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Dromni">
+    <meta property="og:title" content="Contact | Dromni">
+    <meta property="og:description" content="Request a quote, book a demo, or ask about partnerships. Contact the Dromni team.">
+    <meta property="og:url" content="https://dromniai.com/contact/">
+    <meta property="og:image" content="https://dromniai.com/images/og/contact.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/site.css?v=20261204-2">
+    <script src="/site.js?v=20261204-2" defer></script>
+    <link rel="alternate" hreflang="en" href="https://dromniai.com/contact/"><link rel="alternate" hreflang="es" href="https://dromniai.com/es/contact/"><link rel="alternate" hreflang="x-default" href="https://dromniai.com/contact/">
+</head>
+<body data-page="contact">
+    <div data-site-header></div>
+
+    <main id="main-content">
+        <header class="page-hero">
+            <div class="container">
+                <p class="eyebrow">Contact</p>
+                <h1>Let’s talk about your mission</h1>
+                <p>Tell us what you need to move, spray, or reach. An engineer will reply within one business day.</p>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container contact-grid">
+                <form class="contact-form" id="inquiry" novalidate>
+                    <div class="cf-row">
+                        <label><span>Name</span><input name="name" autocomplete="name" required></label>
+                        <label><span>Company</span><input name="company" autocomplete="organization"></label>
+                    </div>
+                    <div class="cf-row">
+                        <label><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+                        <label><span>Phone</span><input type="tel" name="phone" autocomplete="tel"></label>
+                    </div>
+                    <div class="cf-row">
+                        <label><span>I’m interested in</span>
+                            <select name="topic">
+                                <option value="quote">A quote</option>
+                                <option value="demo">A demo</option>
+                                <option value="partner">Partnership or distribution</option>
+                                <option value="tech">OMAC / DDOP technology</option>
+                                <option value="mfg">Manufacturing Center updates</option>
+                                <option value="other">Something else</option>
+                            </select>
+                        </label>
+                        <label><span>Platform</span>
+                            <select name="platform">
+                                <option value="">Not sure yet</option>
+                                <option>DR800</option><option>DR450</option><option>DR240</option><option>DR 400</option><option>DRF400</option><option>DU450</option><option>DU1350</option>
+                            </select>
+                        </label>
+                    </div>
+                    <label><span>Country or region</span><input name="country" autocomplete="country-name"></label>
+                    <label><span>Message</span><textarea name="message" rows="6" required placeholder="Your site, payload, distance, terrain, and timeline"></textarea></label>
+                    <input type="text" name="_honey" class="cf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <div class="cf-actions">
+                        <button class="button" type="submit">Send message</button>
+                        <p class="cf-note">By sending, you agree to our <a href="/privacy/">Privacy Policy</a>.</p>
+                    </div>
+                    <p class="cf-status" role="status" aria-live="polite"></p>
+                </form>
+                <aside class="contact-side">
+                    <div class="tile">
+                        <h3>Sales &amp; partnerships</h3>
+                        <p><strong>William Hou</strong><br><a href="tel:+19179335655">(917) 933-5655</a><br><a href="mailto:william@dromniai.com">william@dromniai.com</a></p>
+                    </div>
+                    <div class="tile">
+                        <h3>Headquarters</h3>
+                        <p>Future headquarters and Manufacturing Center<br>New Jersey, United States</p>
+                    </div>
+                    <div class="tile">
+                        <h3>Response time</h3>
+                        <p>We reply within one business day, Monday to Friday.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <div id="contact" data-site-footer></div>
+    <script>
+    (function () {
+        var f = document.getElementById("inquiry"); if (!f) return;
+        var es = document.documentElement.lang === "es";
+        var msg = es ? {ok: "¡Gracias! Recibimos su mensaje y le responderemos en un día hábil.", err: "No se pudo enviar. Escríbanos a william@dromniai.com.", req: "Complete su nombre, correo y mensaje.", sending: "Enviando…"}
+                     : {ok: "Thank you! We received your message and will reply within one business day.", err: "Sending failed. Please email william@dromniai.com.", req: "Please fill in your name, email, and message.", sending: "Sending…"};
+        var q = new URLSearchParams(location.search);
+        if (q.get("topic")) f.topic.value = q.get("topic");
+        if (q.get("platform")) f.platform.value = q.get("platform");
+        f.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var st = f.querySelector(".cf-status"), btn = f.querySelector("button");
+            if (!f.name.value.trim() || !f.email.checkValidity() || !f.email.value || !f.message.value.trim()) { st.textContent = msg.req; st.className = "cf-status err"; return; }
+            if (f._honey.value) return;
+            var data = Object.fromEntries(new FormData(f).entries());
+            data._subject = "Website inquiry: " + f.topic.options[f.topic.selectedIndex].text + (data.platform ? " · " + data.platform : "");
+            data._template = "table"; data._captcha = "false"; data.page = location.href;
+            btn.disabled = true; st.textContent = msg.sending; st.className = "cf-status";
+            fetch("https://formsubmit.co/ajax/william@dromniai.com", {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(data)})
+                .then(function (r) { return r.json(); })
+                .then(function (j) { if (String(j.success) === "true") { f.reset(); st.textContent = msg.ok; st.className = "cf-status ok"; } else throw 0; })
+                .catch(function () { st.textContent = msg.err; st.className = "cf-status err"; })
+                .finally(function () { btn.disabled = false; });
+        });
+    })();
+    </script>
+</body>
+</html>
