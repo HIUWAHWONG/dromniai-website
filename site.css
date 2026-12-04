@@ -1178,3 +1178,7 @@ body[data-page="manufacturing"] .split:has(.plan-fig) { grid-template-columns: 1
 .tiles-compact .tile h3 { margin-bottom: 6px; }
 .tiles-compact .tile p { margin: 0; }
 @media (max-width: 900px) { .tiles.tiles-compact { grid-template-columns: repeat(2, minmax(0,1fr)) !important; } }
+.mfg-plan-fig { margin: 28px 0 28px; }
+.mfg-plan-fig img { width: 100%; display: block; border-radius: 18px; }
+.feature-list.mfg-points { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px 28px; margin-top: 26px; }
+@media (max-width: 900px) { .feature-list.mfg-points { grid-template-columns: 1fr; } }
